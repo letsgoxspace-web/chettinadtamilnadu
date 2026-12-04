@@ -48,3 +48,4 @@
 .story-dots{top:auto;bottom:clamp(70px,8vw,96px);right:clamp(24px,6vw,92px)}
 body{overflow-x:hidden}
 @media(max-width:680px){.story-show{height:calc(100svh - 82px);min-height:420px}.story-cap{left:22px;max-width:85%}.story-dots{display:flex;bottom:60px;right:22px}}
+@media(max-width:680px){.story-cap{bottom:84px}.story-count{bottom:88px;right:22px}.story-dots{bottom:128px}}
