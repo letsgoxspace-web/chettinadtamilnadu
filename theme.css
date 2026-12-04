@@ -119,3 +119,13 @@ html[dir=rtl] .h2-shade{background:linear-gradient(270deg,rgba(4,22,15,.88) 0%,r
   .h2-arrows button{width:34px;height:34px}
 }
 @media(prefers-reduced-motion:reduce){.h2-slide,.h2-script,.h2-title,.h2-sub{transition:none}.h2-bar i.run{animation:none}}
+/* v2: keep logo + image titles clear — text sits in the bottom band only */
+.h2-img{object-position:center top}
+.h2-shade{background:linear-gradient(0deg,rgba(4,22,15,.96) 0%,rgba(4,22,15,.82) 24%,rgba(4,22,15,.35) 42%,rgba(4,22,15,0) 56%)!important}
+html[dir=rtl] .h2-shade{background:linear-gradient(0deg,rgba(4,22,15,.96) 0%,rgba(4,22,15,.82) 24%,rgba(4,22,15,.35) 42%,rgba(4,22,15,0) 56%)!important}
+.h2-copy{bottom:76px;max-width:min(1100px,90vw)}
+.h2-kicker{display:none}
+.h2-script{margin-top:0;font-size:clamp(24px,2.4vw,34px)}
+.h2-title{font-size:clamp(34px,4.4vw,64px);margin:2px 0 6px}
+.h2-sub{margin-bottom:18px}
+@media(max-width:680px){.h2-copy{bottom:64px}.h2-title{font-size:clamp(30px,8.5vw,40px)}}
