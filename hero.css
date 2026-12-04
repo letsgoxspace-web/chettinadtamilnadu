@@ -97,3 +97,11 @@
  .hx-cta{padding:8px 14px!important;font-size:7.5px!important}.hx-more{font-size:7.5px!important}
 }
 @media(max-width:680px){.hx-copy{bottom:150px!important}}
+/* v5: bottom text another 30% smaller */
+.hx-slogan{font-size:clamp(18px,2.55vw,36px)!important;margin:8px 0 12px!important}
+.hx-eyebrow{font-size:7px!important;letter-spacing:.28em}
+.hx-eyebrow:before,.hx-eyebrow:after{width:18px}
+.hx-cta{padding:7px 14px!important;font-size:7px!important;letter-spacing:.18em}
+.hx-more{font-size:7px!important}
+.hx-copy{bottom:64px}
+@media(max-width:680px){.hx-slogan{font-size:clamp(16px,4.6vw,20px)!important}.hx-eyebrow{font-size:6.5px!important}.hx-cta{padding:6px 11px!important;font-size:6.5px!important}.hx-more{font-size:6.5px!important}}
