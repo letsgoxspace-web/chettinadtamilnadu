@@ -59,4 +59,5 @@
   if(!reduce){var tk=false;addEventListener('scroll',function(){if(tk)return;tk=true;requestAnimationFrame(function(){tk=false;var y=Math.min(scrollY,innerHeight);stage.style.transform='translateY('+(y*0.25)+'px)';copy.style.transform='translateY('+(y*0.12)+'px)';copy.style.opacity=String(Math.max(0,1-y/(innerHeight*0.7)))})},{passive:true});}
   if(reduce)setPaused(true);
   go(0);if(reduce)setPaused(true);
+  addEventListener('load',function(){var i=2;(function next(){if(i>=S.length)return;load(i++);setTimeout(next,600)})()});
 })();
