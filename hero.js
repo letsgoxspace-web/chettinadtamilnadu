@@ -31,6 +31,13 @@
     ['hx-herbal-garden','Garden Fresh','Calm, Brewed Fresh','Herbal tea with honey, lavender and fresh mint',{f:'scale(1.0) rotate(0.5deg)',t:'scale(1.1) rotate(0deg)',o:'60% 50%'},'58% 50%','#menu'],
     ['st-pouring-coffee','Hot & Fresh','Poured With Love','Coffee being poured into a white cup with beans',{f:'scale(1.08) translateX(2%)',t:'scale(1.14) translateX(-1%)',o:'45% 50%'},'45% 50%','#menu'],
     ['hx-sweets','Sweet Endings','Life Is Sweeter Here','Platter of colourful Indian sweets with candles',{f:'scale(1.03) translateY(-2%)',t:'scale(1.13) translateY(1%)',o:'50% 50%'},'50% 50%','#menu'],
+    ['hx-temple-pond','Sacred Mornings','Where Every Feast Begins','Temple steps with lamps and marigolds beside a lotus pond at sunrise',{f:'scale(1.14) translateX(-2%)',t:'scale(1.04) translateX(1%)',o:'60% 50%'},'70% 50%','#story'],
+    ['hx-spice-harvest','The Soul of Chettinad','Spice Is Our Story','Colourful whole spices, dried fruit and nuts on dark wood',{f:'scale(1.02) rotate(0.4deg)',t:'scale(1.12) rotate(0deg)',o:'50% 50%'},'50% 50%','#story'],
+    ['hx-gulab-jamun','Sweet Endings','Dipped in Golden Syrup','Gulab jamun on a silver plate with syrup and rose petals',{f:'scale(1.1) translateY(2%)',t:'scale(1.02) translateY(-1%)',o:'55% 45%'},'55% 45%','#menu'],
+    ['hx-herbal-pour','Slow & Soothing','Steeped in Calm','Dried flowers poured into a glass teapot of herbal tea',{f:'scale(1.05) translateX(-2%)',t:'scale(1.13) translateX(1%)',o:'60% 45%'},'65% 45%','#menu'],
+    ['hx-kesar-milk','Saffron & Almond','Golden Warmth in a Clay Cup','Kesar badam milk in a clay cup with saffron and nuts',{f:'scale(1.16)',t:'scale(1.05)',o:'45% 55%'},'45% 55%','#menu'],
+    ['hx-juice-splash','Freshly Pressed','Colour in Every Glass','Fresh fruit juices with a vivid splash',{f:'scale(1.03) translateY(-2%)',t:'scale(1.12) translateY(1%)',o:'50% 50%'},'50% 50%','#menu'],
+    ['hx-hibiscus-tea','Bright & Refreshing','A Ruby Sip of Calm','Hibiscus and orange tea in a glass cup with mint',{f:'scale(1.12) translateX(2%)',t:'scale(1.03) translateX(-1%)',o:'45% 55%'},'45% 55%','#menu'],
     ['hx-doha-skyline','Now Serving Bin Omran, Doha','Tamil Nadu, Served in Doha','Doha skyline across the bay at sunset',{f:'scale(1.06) translateX(2%)',t:'scale(1.12) translateX(-1%)',o:'70% 50%'},'60% 50%','#contact']
   ];
   var stage=document.getElementById('hxStage');if(!stage)return;

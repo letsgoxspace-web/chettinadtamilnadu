@@ -1,13 +1,8 @@
 /* Our Story slideshow + original ambient South Indian-style music (Web Audio, no files) */
 (function(){
   var slides=[
-    ['st-temple-pond.jpg','Where Our Story Begins','Temples, lotus ponds and the flavours of home.'],
     ['menu-chicken-biryani.jpg','Chicken Biryani Special','Slow-cooked, fragrant and full of Chettinad spice.'],
-    ['menu-chicken-rolls.jpg','Crispy Chicken Rolls','The perfect tea-time snack.'],
-    ['st-herbal-pour.jpg','Calm in Every Cup','Soothing herbal teas brewed fresh for you.'],
-    ['st-kesar-milk.jpg','Kesar Badam Milk','Saffron and almonds in a traditional clay cup.'],
-    ['st-gulab-jamun.jpg','Warm Gulab Jamun','Soft, golden and soaked in syrup.'],
-    ['st-hibiscus-tea.jpg','Hibiscus & Orange Tea','A bright, refreshing infusion.']
+    ['menu-chicken-rolls.jpg','Crispy Chicken Rolls','The perfect tea-time snack.']
   ];
   var fx=['fx-zoomin','fx-left','fx-zoomout','fx-right','fx-rise'];
   var grid=document.querySelector('#story .intro-grid');

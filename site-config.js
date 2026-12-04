@@ -75,7 +75,6 @@ window.SITE_CONFIG = {
     {name:{en:'Onion Uthappam',ar:'أوتابام بالبصل',ta:'வெங்காய ஊத்தப்பம்'},category:'Tiffin',image:'assets/hero-alt-05.jpg?v=3',alt:'Onion uthappam with chutneys and sambar'},
     {name:{en:'Poori Set',ar:'بوري',ta:'பூரி செட்'},category:'Tiffin',image:'assets/hero-alt-06.jpg?v=3',alt:'Puffed pooris with potato masala'},
     {name:{en:'Prawn 65',ar:'روبيان 65',ta:'இறால் 65'},category:'Starters & Chinese',image:'assets/hero-alt-09.jpg?v=3',alt:'Crispy prawn 65 with onion and lemon'},
-    {name:{en:'Gobi 65',ar:'جوبي 65',ta:'கோபி 65'},category:'Starters & Chinese',image:'assets/hero-alt-12.jpg?v=3',alt:'Crispy cauliflower gobi 65'},
-    {name:{en:'Fresh Juice',ar:'عصير طازج',ta:'புதிய பழச்சாறு'},category:'Drinks',image:'assets/menu-fresh-juice.jpg?v=3',alt:'Colourful fresh fruit juices'}
+    {name:{en:'Gobi 65',ar:'جوبي 65',ta:'கோபி 65'},category:'Starters & Chinese',image:'assets/hero-alt-12.jpg?v=3',alt:'Crispy cauliflower gobi 65'}
   ]
 };
