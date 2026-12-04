@@ -82,3 +82,4 @@ body{overflow-x:hidden}
 .story-slide.on{z-index:2}
 .story-shade{background:linear-gradient(0deg,rgba(14,9,5,.7),rgba(14,9,5,.25) 16%,transparent 28%)!important}
 .story-slide .bg{filter:blur(28px) brightness(.4) saturate(1.1)}
+.story-slide.was.gone{transition:none}
