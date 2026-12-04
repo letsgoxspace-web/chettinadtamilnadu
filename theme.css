@@ -129,3 +129,27 @@ html[dir=rtl] .h2-shade{background:linear-gradient(0deg,rgba(4,22,15,.96) 0%,rgb
 .h2-title{font-size:clamp(34px,4.4vw,64px);margin:2px 0 6px}
 .h2-sub{margin-bottom:18px}
 @media(max-width:680px){.h2-copy{bottom:64px}.h2-title{font-size:clamp(30px,8.5vw,40px)}}
+/* v3: everything in the banner 40% smaller, no description line, lighter shade so the food shows */
+.h2-sub{display:none!important}
+.h2-shade{background:linear-gradient(0deg,rgba(4,22,15,.85) 0%,rgba(4,22,15,.45) 14%,rgba(4,22,15,0) 30%)!important}
+html[dir=rtl] .h2-shade{background:linear-gradient(0deg,rgba(4,22,15,.85) 0%,rgba(4,22,15,.45) 14%,rgba(4,22,15,0) 30%)!important}
+.h2-copy{bottom:52px}
+.h2-script{font-size:clamp(15px,1.45vw,20px)}
+.h2-title{font-size:clamp(21px,2.65vw,38px);margin:0 0 10px}
+.h2-actions{gap:8px}
+.h2-btn{gap:7px;padding:6px 11px;font-size:8px}
+.h2-btn svg{width:15px;height:15px}
+.h2-btn small{font-size:6px;letter-spacing:.12em}
+.h2-btn b{font-size:10px}
+.h2-menu{padding:9px 13px;font-size:8px}
+.h2-wa{box-shadow:0 5px 14px rgba(37,211,102,.3)}
+.h2-nav{bottom:18px;gap:12px}
+.h2-count{font-size:8px;gap:6px}.h2-count b{font-size:11px}.h2-count span{width:22px}
+.h2-dots{gap:4px}.h2-dots button{width:4px;height:4px}.h2-dots button[aria-current=true]{width:14px}
+.h2-arrows button{width:26px;height:26px;font-size:11px}
+@media(max-width:680px){
+ .h2-copy{bottom:44px}
+ .h2-title{font-size:clamp(19px,5.2vw,24px)}
+ .h2-btn{padding:5px 9px}.h2-btn b{font-size:9px}.h2-btn svg{width:13px;height:13px}
+ .h2-arrows button{width:24px;height:24px}
+}
