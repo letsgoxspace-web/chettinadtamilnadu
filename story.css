@@ -73,3 +73,12 @@ body{overflow-x:hidden}
 .gallery-photo img{position:relative;z-index:1;object-fit:contain!important}
 .gallery-card:hover .gallery-photo img,.gallery-photo:hover img{transform:scale(1.03)!important}
 .story-slide img{color:transparent;font-size:0}
+/* v7: crisp, high-quality photos — no scaling/transparency on the photo itself, clean crossfade */
+.story-slide.on .fg,.fx-left.on .fg,.fx-right.on .fg,.fx-rise.on .fg{animation:none!important;transform:none!important;opacity:1!important}
+.story-slide .fg{image-rendering:auto;backface-visibility:hidden;filter:none}
+.story-slide{transition:opacity 1s ease}
+.story-slide.was{opacity:1;z-index:1;transition:opacity 0s linear 1s}
+.story-slide.was.gone{opacity:0}
+.story-slide.on{z-index:2}
+.story-shade{background:linear-gradient(0deg,rgba(14,9,5,.7),rgba(14,9,5,.25) 16%,transparent 28%)!important}
+.story-slide .bg{filter:blur(28px) brightness(.4) saturate(1.1)}

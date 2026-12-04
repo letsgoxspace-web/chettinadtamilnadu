@@ -30,7 +30,7 @@
       if(tries<20){fg.addEventListener('load',function(){go.t=0;go(n,user)},{once:true});timer=setTimeout(function(){go(n,user)},1500);return;}
       go.t=0;if(!user){return go(n+1)}}
     go.t=0;
-    if(cur>=0){els[cur].classList.remove('on');els[cur].classList.add('was');}
+    [].forEach.call(els,function(e){e.classList.remove('was','gone')});if(cur>=0&&cur!==n){var o=els[cur];o.classList.remove('on');o.classList.add('was');setTimeout(function(){o.classList.add('gone')},1050);}
     var prev=cur;cur=n;els[n].classList.remove('was');void els[n].offsetWidth;els[n].classList.add('on');
     cap.classList.add('swap');setTimeout(function(){cap.textContent=slides[n][1];cap.classList.remove('swap')},350);
     num.textContent=String(n+1).padStart(2,'0');
