@@ -102,7 +102,7 @@
     var h='';cfg.menu.forEach(function(d,i){h+='<span class="mq-food">'+esc((d.name[L]||d.name.en)).toUpperCase()+'</span><i>✳</i>';if((i+1)%5===0)h+=brand;});
     if(cfg.menu.length%5)h+=brand;
     mq.innerHTML=h+h; // doubled for a seamless loop
-    requestAnimationFrame(function(){var w=mq.scrollWidth/2;mq.style.animationDuration=Math.max(40,w/70)+'s';});}
+    var w=mq.scrollWidth/2;mq.style.animationDuration=(w>0?Math.max(40,w/70):300)+'s';}
   buildTicker();
   new MutationObserver(buildTicker).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 })();
