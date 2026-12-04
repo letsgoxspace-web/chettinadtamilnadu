@@ -13,7 +13,9 @@
     ['hero-03-coffee-beans.jpg','Roasted with care','Premium Coffee Beans','Dark and medium roasts for the perfect cup.'],
     ['menu-herbal-tea.jpg','Warm & soothing','Spiced Herbal Tea','Cinnamon, star anise and cardamom in every sip.'],
     ['hero-02-herbal-tea.jpg','Garden fresh','Herbal Garden Tea','Calming herbs, honey and lemon.'],
-    ['menu-fresh-juice.jpg','Cool & refreshing','Fresh Fruit Juices','Squeezed fresh for you, every day.']
+    ['menu-fresh-juice.jpg','Cool & refreshing','Fresh Fruit Juices','Squeezed fresh for you, every day.'],
+    ['hero-01-spiced-tea.jpg','Winter warmer','Spiced Fruit Tea','Cinnamon, clove and orange, served hot.'],
+    ['hero-05-pouring-coffee.jpg','Hot & fresh','Freshly Poured Coffee','Brewed strong and served steaming hot.']
   ];
   var box=document.getElementById('h2Slides');if(!box)return;
   var title=document.getElementById('h2Title'),sub=document.getElementById('h2Sub'),scr=document.getElementById('h2Script'),
