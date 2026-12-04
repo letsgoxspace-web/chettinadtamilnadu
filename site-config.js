@@ -8,13 +8,13 @@ window.SITE_CONFIG = {
   email: 'hello@chettinadtamilnadu.com',
   website: 'https://chettinadtamilnadu.com',
   address: 'Building No. 59, Zone 37, Street 856, Bin Omran, near Green Mosque, Doha, Qatar',
-  hours: '24 hours, 7 days',
+  hours: 'Daily 7:00 AM – 11:00 PM',
   delivery: 'Free delivery',
   directionsUrl: 'https://www.google.com/maps/dir/?api=1&destination=Chettinad+Tamilnadu+Restaurant%2C+Al+Yarmouk+St%2C+Doha&destination_place_id=ChIJVarNdCTbRT4RNf-63tRXyyA',
   mapEmbedUrl: 'https://maps.google.com/maps?q=Chettinad%20Tamilnadu%20Restaurant%2C%20Al%20Yarmouk%20St%2C%20Doha%2C%20Qatar&z=17&hl=en&output=embed',
   mapUrl: 'https://www.google.com/maps/search/?api=1&query=Chettinad+Tamilnadu+Restaurant&query_place_id=ChIJVarNdCTbRT4RNf-63tRXyyA',
   geo: {lat: 25.2994066, lng: 51.4981153},
-  announcement: '24 hours, 7 days · Free delivery',
+  announcement: 'Open daily 7 AM – 11 PM · Free delivery',
   menu: [
     // [English, Arabic, Tamil, QAR price, category, vegetarian, spicy]
     ['Idly (3 pcs)','إدلي (٣ قطع)','இட்லி (3)', '5.00','Breakfast & Dinner',true,false],
