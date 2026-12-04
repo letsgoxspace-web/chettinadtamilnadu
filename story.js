@@ -1,16 +1,10 @@
 /* Our Story slideshow + original ambient South Indian-style music (Web Audio, no files) */
 (function(){
   var slides=[
-    ['menu-chettinad-chicken.jpg','Chettinad Fried Chicken'],
-    ['menu-mutton-biryani.jpg','Chettinad Biryani'],
-    ['hero-alt-07.jpg','Pepper Roast'],
-    ['hero-alt-04.jpg','Pongal & Vada'],
-    ['hero-alt-08.jpg','Prawn Masala Fry'],
-    ['hero-alt-05.jpg','Onion Uthappam'],
-    ['hero-alt-09.jpg','Prawn 65 Special'],
-    ['hero-alt-06.jpg','Poori Set'],
-    ['menu-grilled-chicken.jpg','Grilled Chicken'],
-    ['hero-alt-12.jpg','Gobi 65']
+    ['menu-chicken-biryani.jpg','Chicken Biryani Special'],
+    ['menu-chicken-rolls.jpg','Crispy Chicken Rolls'],
+    ['menu-fish-fry.jpg','Spicy Chettinad Fish Fry'],
+    ['menu-vada.jpg','Crispy Medu Vada']
   ];
   var fx=['fx-zoomin','fx-left','fx-zoomout','fx-right','fx-rise'];
   var grid=document.querySelector('#story .intro-grid');
@@ -19,7 +13,7 @@
   var track=document.createElement('div');track.className='story-track';show.appendChild(track);
   slides.forEach(function(s,i){var d=document.createElement('div');d.className='story-slide '+fx[i%fx.length];
     d.innerHTML='<img class="bg" src="assets/'+s[0]+'" alt="" aria-hidden="true"><img class="fg" src="assets/'+s[0]+'" alt="'+s[1]+'">';track.appendChild(d);});
-  show.insertAdjacentHTML('beforeend','<div class="story-shade"></div><div class="story-cap"><small>CHETTINAD TAMILNADU · SIGNATURE</small><b></b></div><div class="story-count"><span>01</span> / 10</div><div class="story-dots"></div><div class="story-bar"><i></i></div>');
+  show.insertAdjacentHTML('beforeend','<div class="story-shade"></div><div class="story-cap"><small>CHETTINAD TAMILNADU · SIGNATURE</small><b></b></div><div class="story-count"><span>01</span> / '+String(slides.length).padStart(2,'0')+'</div><div class="story-dots"></div><div class="story-bar"><i></i></div>');
   grid.parentNode.appendChild(show);
   var els=track.children,cap=show.querySelector('.story-cap b'),num=show.querySelector('.story-count span'),bar=show.querySelector('.story-bar i'),dots=show.querySelector('.story-dots');
   slides.forEach(function(s,i){var b=document.createElement('button');b.setAttribute('aria-label','Show '+s[1]);b.onclick=function(){go(i,true)};dots.appendChild(b);});

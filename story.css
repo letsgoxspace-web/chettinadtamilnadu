@@ -100,3 +100,6 @@ body{overflow-x:hidden}
 .marquee .mq-brand a:hover{text-decoration:underline}
 .marquee i{font-style:normal;color:#e1bd7a;margin:0 18px}
 html[dir=rtl] .marquee>div{animation-direction:reverse}
+/* v13: landscape photos fill the Our Story screen */
+.story-slide .fg{object-fit:cover!important;object-position:center top}
+@media(max-aspect-ratio:4/3){.story-slide .fg{object-fit:contain!important}}
