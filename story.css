@@ -49,3 +49,17 @@
 body{overflow-x:hidden}
 @media(max-width:680px){.story-show{height:calc(100svh - 82px);min-height:420px}.story-cap{left:22px;max-width:85%}.story-dots{display:flex;bottom:60px;right:22px}}
 @media(max-width:680px){.story-cap{bottom:84px}.story-count{bottom:88px;right:22px}.story-dots{bottom:128px}}
+/* v4: never crop the photos (logos stay whole) — full image on top of a blurred fill */
+.story-track{inset:0!important;transform:none!important}
+.story-slide{transition:opacity 1.2s ease-in-out;background:#140d08}
+.story-slide .bg{position:absolute;inset:-40px;width:calc(100% + 80px);height:calc(100% + 80px);object-fit:cover;filter:blur(28px) brightness(.45) saturate(1.2);transform:none!important;animation:none!important}
+.story-slide .fg{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;z-index:1}
+.story-slide.on .fg{animation:s-breathe 6.5s ease-out both!important}
+@keyframes s-breathe{from{transform:scale(.95);opacity:.85}to{transform:scale(1);opacity:1}}
+.fx-left.on .fg{animation-name:s-inleft!important}
+.fx-right.on .fg{animation-name:s-inright!important}
+.fx-rise.on .fg{animation-name:s-inrise!important}
+@keyframes s-inleft{from{transform:translateX(3%) scale(.95)}to{transform:none}}
+@keyframes s-inright{from{transform:translateX(-3%) scale(.95)}to{transform:none}}
+@keyframes s-inrise{from{transform:translateY(3%) scale(.95)}to{transform:none}}
+.story-shade{background:linear-gradient(0deg,rgba(14,9,5,.75),transparent 30%)}

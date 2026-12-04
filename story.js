@@ -18,7 +18,7 @@
   var show=document.createElement('div');show.className='story-show';show.setAttribute('aria-label','Our dishes slideshow');
   var track=document.createElement('div');track.className='story-track';show.appendChild(track);
   slides.forEach(function(s,i){var d=document.createElement('div');d.className='story-slide '+fx[i%fx.length];
-    var im=new Image();im.src='assets/'+s[0];im.alt=s[1];im.loading=i<2?'eager':'lazy';im.decoding='async';d.appendChild(im);track.appendChild(d);});
+    var lz=i<2?'eager':'lazy';d.innerHTML='<img class="bg" src="assets/'+s[0]+'" alt="" aria-hidden="true" loading="'+lz+'"><img class="fg" src="assets/'+s[0]+'" alt="'+s[1]+'" loading="'+lz+'" decoding="async">';track.appendChild(d);});
   show.insertAdjacentHTML('beforeend','<div class="story-shade"></div><div class="story-cap"><small>CHETTINAD TAMILNADU · SIGNATURE</small><b></b></div><div class="story-count"><span>01</span> / 10</div><div class="story-dots"></div><div class="story-bar"><i></i></div>');
   grid.parentNode.appendChild(show);
   var els=track.children,cap=show.querySelector('.story-cap b'),num=show.querySelector('.story-count span'),bar=show.querySelector('.story-bar i'),dots=show.querySelector('.story-dots');
@@ -36,7 +36,7 @@
   // parallax
   var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,ticking=false;
   function para(){ticking=false;var r=show.getBoundingClientRect(),vh=innerHeight;
-    if(r.bottom<0||r.top>vh)return;var p=(r.top+r.height/2-vh/2)/vh;track.style.transform='translateY('+(p*-14)+'%)';}
+    if(r.bottom<0||r.top>vh)return;var p=(r.top+r.height/2-vh/2)/vh;[].forEach.call(track.querySelectorAll('.bg'),function(b){b.style.transform='translateY('+(p*-30)+'px)'});}
   if(!reduce){addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(para)}},{passive:true});para();}
   // swipe on mobile
   var sx=null;show.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});
