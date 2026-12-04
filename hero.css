@@ -82,3 +82,17 @@
 .hx-foot,.hx-bar{z-index:8}
 .hx-slogan{text-shadow:0 2px 6px rgba(0,0,0,.45),0 6px 40px rgba(0,0,0,.6)}
 .hx-eyebrow{text-shadow:0 1px 8px rgba(0,0,0,.7)}
+/* v3: text 30% smaller, placed near the bottom */
+.hx-copy{top:auto!important;bottom:78px;translate:-50% 0!important}
+.hx-slogan{font-size:clamp(24px,3.65vw,52px)!important;margin:12px 0 18px!important}
+.hx-eyebrow{font-size:8px!important;letter-spacing:.3em}
+.hx-eyebrow:before,.hx-eyebrow:after{width:24px}
+.hx-cta{padding:9px 20px!important;font-size:8px!important}
+.hx-more{font-size:8.5px!important}
+.hx-veil{background:linear-gradient(180deg,rgba(14,11,8,.4) 0%,rgba(14,11,8,0) 20%,rgba(14,11,8,0) 52%,rgba(14,11,8,.55) 74%,rgba(14,11,8,.88) 100%)!important}
+@media(max-width:680px){
+ .hx-copy{bottom:118px!important;width:92vw}
+ .hx-slogan{font-size:clamp(21px,6.3vw,28px)!important;margin:10px 0 14px!important}
+ .hx-eyebrow{font-size:7px!important}
+ .hx-cta{padding:8px 14px!important;font-size:7.5px!important}.hx-more{font-size:7.5px!important}
+}
