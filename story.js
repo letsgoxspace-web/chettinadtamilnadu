@@ -1,10 +1,28 @@
 /* Our Story slideshow + original ambient South Indian-style music (Web Audio, no files) */
 (function(){
   var slides=[
-    ['menu-chicken-biryani.jpg','Chicken Biryani Special'],
-    ['menu-chicken-rolls.jpg','Crispy Chicken Rolls'],
-    ['menu-fish-fry.jpg','Spicy Chettinad Fish Fry'],
-    ['menu-vada.jpg','Crispy Medu Vada']
+    ['story-10.jpg','From the Land of the Cholas','Our recipes carry centuries of Tamil heritage.'],
+    ['story-02.jpg','A Feast on Every Leaf','Idli, dosa, vada, rice and curries, served with love.'],
+    ['menu-chicken-biryani.jpg','Chicken Biryani Special','Slow-cooked, fragrant and full of Chettinad spice.'],
+    ['story-04.jpg','Rooted in Tradition','Every meal begins with respect for our roots.'],
+    ['story-16.jpg','Ancient Spice Wisdom','Hand-picked herbs and spices, ground fresh every day.'],
+    ['menu-fish-fry.jpg','Spicy Chettinad Fish Fry','Coastal flavours, fried golden and crisp.'],
+    ['story-07.jpg','Family is Everything','Come together, share a meal, make memories.'],
+    ['story-11.jpg','A Banana Leaf Celebration','The grand South Indian sadhya experience.'],
+    ['menu-vada.jpg','Crispy Medu Vada','Golden, fluffy and served hot with chutneys.'],
+    ['story-15.jpg','Chai in the Rain','Nothing warms the soul like a hot cup of tea.'],
+    ['story-09.jpg','Our Famous Masala Chai','Brewed strong, poured with a smile.'],
+    ['story-06.jpg','Calm in Every Cup','Soothing herbal teas made fresh for you.'],
+    ['story-18.jpg','Herbal Tea Collection','Mint, ginger and chamomile for every mood.'],
+    ['menu-chicken-rolls.jpg','Crispy Chicken Rolls','The perfect tea-time snack.'],
+    ['story-08.jpg','Cool Neer Mor','Spiced buttermilk to beat the Doha heat.'],
+    ['story-12.jpg','Thick Malai Lassi','Creamy, chilled and topped with dry fruits.'],
+    ['story-13.jpg','Mango Lassi','Sweet mango blended with fresh yogurt.'],
+    ['story-01.jpg','Kesar Badam Milk','Saffron and almonds in a traditional clay cup.'],
+    ['story-14.jpg','Matka Kulfi & Rabri','A royal Indian dessert to end your meal.'],
+    ['story-03.jpg','Pure & Natural','Only natural ingredients, never shortcuts.'],
+    ['story-05.jpg','Taste of Royal India','Flavours fit for kings, served every day.'],
+    ['story-17.jpg','Now Serving Doha','Authentic Tamil taste in Bin Omran, Qatar.']
   ];
   var fx=['fx-zoomin','fx-left','fx-zoomout','fx-right','fx-rise'];
   var grid=document.querySelector('#story .intro-grid');
@@ -12,10 +30,10 @@
   var show=document.createElement('div');show.className='story-show';show.setAttribute('aria-label','Our dishes slideshow');
   var track=document.createElement('div');track.className='story-track';show.appendChild(track);
   slides.forEach(function(s,i){var d=document.createElement('div');d.className='story-slide '+fx[i%fx.length];
-    d.innerHTML='<img class="bg" src="assets/'+s[0]+'" alt="" aria-hidden="true"><img class="fg" src="assets/'+s[0]+'" alt="'+s[1]+'">';track.appendChild(d);});
-  show.insertAdjacentHTML('beforeend','<div class="story-shade"></div><div class="story-cap"><small>CHETTINAD TAMILNADU · SIGNATURE</small><b></b></div><div class="story-count"><span>01</span> / '+String(slides.length).padStart(2,'0')+'</div><div class="story-dots"></div><div class="story-bar"><i></i></div>');
+    d.innerHTML='<img class="bg" src="assets/'+s[0]+'" loading="'+(i<2?'eager':'lazy')+'" alt="" aria-hidden="true"><img class="fg" src="assets/'+s[0]+'" loading="'+(i<2?'eager':'lazy')+'" alt="'+s[1]+'">';track.appendChild(d);});
+  show.insertAdjacentHTML('beforeend','<div class="story-shade"></div><div class="story-cap"><small>Chettinad Tamilnadu Restaurant</small><b></b><p class="story-msg"></p></div><div class="story-count"><span>01</span> / '+String(slides.length).padStart(2,'0')+'</div><div class="story-dots"></div><div class="story-bar"><i></i></div>');
   grid.parentNode.appendChild(show);
-  var els=track.children,cap=show.querySelector('.story-cap b'),num=show.querySelector('.story-count span'),bar=show.querySelector('.story-bar i'),dots=show.querySelector('.story-dots');
+  var els=track.children,cap=show.querySelector('.story-cap'),capT=show.querySelector('.story-cap b'),capM=show.querySelector('.story-msg'),num=show.querySelector('.story-count span'),bar=show.querySelector('.story-bar i'),dots=show.querySelector('.story-dots');
   slides.forEach(function(s,i){var b=document.createElement('button');b.setAttribute('aria-label','Show '+s[1]);b.onclick=function(){go(i,true)};dots.appendChild(b);});
   var cur=-1,timer;
   function go(n,user){n=(n+slides.length)%slides.length;
@@ -26,7 +44,7 @@
     go.t=0;
     [].forEach.call(els,function(e){e.classList.remove('was','gone')});if(cur>=0&&cur!==n){var o=els[cur];o.classList.remove('on');o.classList.add('was');setTimeout(function(){o.classList.add('gone')},1050);}
     var prev=cur;cur=n;els[n].classList.remove('was');void els[n].offsetWidth;els[n].classList.add('on');
-    cap.classList.add('swap');setTimeout(function(){cap.textContent=slides[n][1];cap.classList.remove('swap')},350);
+    cap.classList.add('swap');setTimeout(function(){capT.textContent=slides[n][1];capM.textContent=slides[n][2]||'';cap.classList.remove('swap')},350);
     num.textContent=String(n+1).padStart(2,'0');
     [].forEach.call(dots.children,function(d,i){d.setAttribute('aria-current',i===n)});
     bar.classList.remove('run');void bar.offsetWidth;bar.classList.add('run');
