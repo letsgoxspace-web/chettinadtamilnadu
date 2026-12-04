@@ -126,3 +126,7 @@ html[dir=rtl] .marquee>div{animation-direction:reverse}
  .story-cap{bottom:16px!important;width:92%!important}
  .story-count{bottom:auto!important;top:calc(56.25vw - 26px)}
 }
+/* v16: bilingual centred headline */
+.story-cap small{font:500 9px 'Cinzel',serif!important;letter-spacing:.3em;color:#e2c27c;text-transform:uppercase}
+.story-cap b{font-size:clamp(20px,2.2vw,30px)!important}
+.story-msg{font:400 clamp(15px,1.3vw,19px)/1.4 'Amiri','Noto Naskh Arabic',serif!important;color:#f1d491!important;margin-top:4px!important}
