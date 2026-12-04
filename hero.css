@@ -73,3 +73,12 @@
 /* keep clear of the floating Music and Chat buttons */
 .hx-foot{left:clamp(150px,12vw,190px);right:clamp(170px,13vw,200px)}
 @media(max-width:680px){.hx-foot{left:12px;right:12px;bottom:72px}.hx-copy{top:46%}}
+/* layering + legibility */
+.hx-stage{z-index:0}
+.hx-veil{z-index:6;background:
+ radial-gradient(ellipse 55% 42% at 50% 50%,rgba(14,11,8,.62) 0%,rgba(14,11,8,.38) 55%,rgba(14,11,8,.12) 85%),
+ linear-gradient(180deg,rgba(14,11,8,.5) 0%,rgba(14,11,8,.12) 24%,rgba(14,11,8,.12) 68%,rgba(14,11,8,.8) 100%)!important}
+.hx-copy{z-index:7}
+.hx-foot,.hx-bar{z-index:8}
+.hx-slogan{text-shadow:0 2px 6px rgba(0,0,0,.45),0 6px 40px rgba(0,0,0,.6)}
+.hx-eyebrow{text-shadow:0 1px 8px rgba(0,0,0,.7)}
