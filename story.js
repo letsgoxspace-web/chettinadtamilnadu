@@ -2,15 +2,15 @@
 (function(){
   var slides=[
     ['menu-chettinad-chicken.jpg','Chettinad Fried Chicken'],
-    ['menu-masala-dosa.jpg','Ghee Roast Dosa'],
-    ['menu-chicken-biryani.jpg','Chicken Biryani Special'],
-    ['menu-vada.jpg','Medu Vada & Chutneys'],
-    ['menu-fish-fry.jpg','Spiced Fish Fry'],
-    ['menu-samosa.jpg','Golden Samosa'],
-    ['menu-mutton-biryani.jpg','Mutton Biryani'],
-    ['menu-herbal-tea.jpg','Spiced Herbal Tea'],
-    ['menu-fresh-juice.jpg','Fresh Juices'],
-    ['hero-02-herbal-tea.jpg','Garden Herbal Tea']
+    ['menu-mutton-biryani.jpg','Chettinad Biryani'],
+    ['hero-alt-07.jpg','Pepper Roast'],
+    ['hero-alt-04.jpg','Pongal & Vada'],
+    ['hero-alt-08.jpg','Prawn Masala Fry'],
+    ['hero-alt-05.jpg','Onion Uthappam'],
+    ['hero-alt-09.jpg','Prawn 65 Special'],
+    ['hero-alt-06.jpg','Poori Set'],
+    ['menu-grilled-chicken.jpg','Grilled Chicken'],
+    ['hero-alt-12.jpg','Gobi 65']
   ];
   var fx=['fx-zoomin','fx-left','fx-zoomout','fx-right','fx-rise'];
   var grid=document.querySelector('#story .intro-grid');
