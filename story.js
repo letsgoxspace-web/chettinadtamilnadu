@@ -1,8 +1,34 @@
 /* Our Story slideshow + original ambient South Indian-style music (Web Audio, no files) */
 (function(){
   var slides=[
-    ['menu-chicken-biryani.jpg','Chicken Biryani Special','Slow-cooked, fragrant and full of Chettinad spice.'],
-    ['menu-chicken-rolls.jpg','Crispy Chicken Rolls','The perfect tea-time snack.']
+    ["st-chai-rain.jpg","Brewed With Soul","Chai That Feels Like Home","شاي يشعرك بدفء البيت"],
+    ["hx-temple-bells.jpg","Rooted in Tradition","Every Meal Is a Ritual","كل وجبة طقسٌ أصيل"],
+    ["menu-chicken-biryani.jpg","Chef’s Special","Chicken Biryani Special","برياني الدجاج المميز"],
+    ["st-spice-book.jpg","The Soul of Chettinad","Ancient Spice Wisdom","حكمة التوابل منذ القِدم"],
+    ["hx-river-festival.jpg","Festivals of Light","Every Celebration Deserves a Feast","كل احتفال يستحق وليمة"],
+    ["hx-temple-beach.jpg","Made for Family","Every Table Is a Homecoming","كل مائدة عودةٌ إلى البيت"],
+    ["st-neer-mor.jpg","Cool & Refreshing","Beat the Doha Heat","انتعش في حرّ الدوحة"],
+    ["st-kulfi.jpg","Royal Desserts","A Sweet Royal Ending","ختامٌ ملكيٌّ حلو"],
+    ["hx-gopuram-night.jpg","Heritage on a Plate","Timeless Taste, Lit by Tradition","مذاق خالد يضيئه التراث"],
+    ["hx-taj.jpg","A Royal Indian Welcome","Dine Like Royalty","تناول طعامك كالملوك"],
+    ["st-coffee-beans.jpg","Roasted With Care","Every Cup Starts Here","كل فنجان يبدأ من هنا"],
+    ["hx-sadhya-boat.jpg","A Celebration Feast","Sail Into a Sea of Flavour","أبحر في بحر من النكهات"],
+    ["st-malai-lassi.jpg","Thick & Chilled","Pure Malai Bliss","متعة الملاي الخالصة"],
+    ["st-natural.jpg","Pure & Natural","Nature's Finest, on Your Plate","أجود ما في الطبيعة على طبقك"],
+    ["st-tea-trio.jpg","Herbal Tea Collection","Calm in Every Cup","هدوء في كل كوب"],
+    ["menu-chicken-rolls.jpg","Tea-Time Treat","Crispy Chicken Rolls","لفائف الدجاج المقرمشة"],
+    ["hx-coffee-grinder.jpg","Freshly Ground","Coffee, the Chettinad Way","القهوة على طريقة شيتيناد"],
+    ["hx-festival-lamps.jpg","Festive Every Day","Celebrate Every Bite","احتفل بكل لقمة"],
+    ["st-spiced-tea.jpg","Winter Warmer","Spice in Every Sip","توابل في كل رشفة"],
+    ["hx-herbal-garden.jpg","Garden Fresh","Calm, Brewed Fresh","هدوءٌ يُحضَّر طازجًا"],
+    ["st-pouring-coffee.jpg","Hot & Fresh","Poured With Love","يُسكب بحب"],
+    ["hx-sweets.jpg","Sweet Endings","Life Is Sweeter Here","الحياة أحلى هنا"],
+    ["hx-temple-pond.jpg","Sacred Mornings","Where Every Feast Begins","حيث تبدأ كل وليمة"],
+    ["hx-spice-harvest.jpg","The Soul of Chettinad","Spice Is Our Story","التوابل هي حكايتنا"],
+    ["hx-herbal-pour.jpg","Slow & Soothing","Steeped in Calm","منقوع بالهدوء"],
+    ["hx-kesar-milk.jpg","Saffron & Almond","Golden Warmth in a Clay Cup","دفء ذهبي في كوب من الفخار"],
+    ["hx-juice-splash.jpg","Freshly Pressed","Colour in Every Glass","ألوان في كل كأس"],
+    ["hx-hibiscus-tea.jpg","Bright & Refreshing","A Ruby Sip of Calm","رشفة ياقوتية من الهدوء"]
   ];
   var fx=['fx-zoomin','fx-left','fx-zoomout','fx-right','fx-rise'];
   var grid=document.querySelector('#story .intro-grid');
@@ -10,11 +36,11 @@
   var show=document.createElement('div');show.className='story-show';show.setAttribute('aria-label','Our dishes slideshow');
   var track=document.createElement('div');track.className='story-track';show.appendChild(track);
   slides.forEach(function(s,i){var d=document.createElement('div');d.className='story-slide '+fx[i%fx.length];
-    d.innerHTML='<img class="bg" src="assets/'+s[0]+'" loading="'+(i<2?'eager':'lazy')+'" alt="" aria-hidden="true"><img class="fg" src="assets/'+s[0]+'" loading="'+(i<2?'eager':'lazy')+'" alt="'+s[1]+'">';track.appendChild(d);});
-  show.insertAdjacentHTML('beforeend','<div class="story-shade"></div><div class="story-cap"><small>Chettinad Tamilnadu Restaurant</small><b></b><p class="story-msg"></p></div><div class="story-count"><span>01</span> / '+String(slides.length).padStart(2,'0')+'</div><div class="story-dots"></div><div class="story-bar"><i></i></div>');
+    d.innerHTML='<img class="bg" src="assets/'+s[0]+'" loading="'+(i<2?'eager':'lazy')+'" alt="" aria-hidden="true"><img class="fg" src="assets/'+s[0]+'" loading="'+(i<2?'eager':'lazy')+'" alt="'+s[2]+'">';track.appendChild(d);});
+  show.insertAdjacentHTML('beforeend','<div class="story-shade"></div><div class="story-cap"><small></small><b></b><p class="story-msg" lang="ar" dir="rtl"></p></div><div class="story-count"><span>01</span> / '+String(slides.length).padStart(2,'0')+'</div><div class="story-dots"></div><div class="story-bar"><i></i></div>');
   grid.parentNode.appendChild(show);
-  var els=track.children,cap=show.querySelector('.story-cap'),capT=show.querySelector('.story-cap b'),capM=show.querySelector('.story-msg'),num=show.querySelector('.story-count span'),bar=show.querySelector('.story-bar i'),dots=show.querySelector('.story-dots');
-  slides.forEach(function(s,i){var b=document.createElement('button');b.setAttribute('aria-label','Show '+s[1]);b.onclick=function(){go(i,true)};dots.appendChild(b);});
+  var els=track.children,cap=show.querySelector('.story-cap'),capT=show.querySelector('.story-cap b'),capS=show.querySelector('.story-cap small'),capM=show.querySelector('.story-msg'),num=show.querySelector('.story-count span'),bar=show.querySelector('.story-bar i'),dots=show.querySelector('.story-dots');
+  slides.forEach(function(s,i){var b=document.createElement('button');b.setAttribute('aria-label','Show '+s[2]);b.onclick=function(){go(i,true)};dots.appendChild(b);});
   var cur=-1,timer;
   function go(n,user){n=(n+slides.length)%slides.length;
     var fg=els[n].querySelector('.fg');
@@ -24,7 +50,7 @@
     go.t=0;
     [].forEach.call(els,function(e){e.classList.remove('was','gone')});if(cur>=0&&cur!==n){var o=els[cur];o.classList.remove('on');o.classList.add('was');setTimeout(function(){o.classList.add('gone')},1050);}
     var prev=cur;cur=n;els[n].classList.remove('was');void els[n].offsetWidth;els[n].classList.add('on');
-    cap.classList.add('swap');setTimeout(function(){capT.textContent=slides[n][1];capM.textContent=slides[n][2]||'';cap.classList.remove('swap')},350);
+    cap.classList.add('swap');setTimeout(function(){capS.textContent=slides[n][1];capT.textContent=slides[n][2];capM.textContent=slides[n][3]||'';cap.classList.remove('swap')},350);
     num.textContent=String(n+1).padStart(2,'0');
     [].forEach.call(dots.children,function(d,i){d.setAttribute('aria-current',i===n)});
     bar.classList.remove('run');void bar.offsetWidth;bar.classList.add('run');
