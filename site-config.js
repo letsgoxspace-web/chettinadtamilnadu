@@ -67,17 +67,17 @@ window.SITE_CONFIG = {
     ['Paneer Butter Masala','بانير زبدة ماسالا','பனீர் பட்டர் மசாலா','13.00','Vegetarian Chinese',true,false]
   ].map(([en,ar,ta,price,category,veg,spicy], i) => ({id:`dish-${i+1}`,name:{en,ar,ta},price,category,veg,spicy})),
   gallery: [
-    {name:{en:'Chicken Biryani',ar:'برياني الدجاج',ta:'சிக்கன் பிரியாணி'},category:'Grill & Biryani',image:'assets/menu-chicken-biryani.jpg',alt:'Chicken biryani on a serving platter'},
-    {name:{en:'Mutton Biryani',ar:'برياني لحم الضأن',ta:'மட்டன் பிரியாணி'},category:'Grill & Biryani',image:'assets/menu-mutton-biryani.jpg',alt:'Mutton biryani with raita'},
-    {name:{en:'Masala Dosa',ar:'ماسالا دوسا',ta:'மசாலா தோசை'},category:'Tiffin',image:'assets/menu-masala-dosa.jpg',alt:'Golden masala dosa with chutneys'},
-    {name:{en:'Chettinad Chicken',ar:'دجاج شيتيناد',ta:'செட்டிநாடு சிக்கன்'},category:'Curries & Seafood',image:'assets/menu-chettinad-chicken.jpg',alt:'Chettinad-style chicken on a platter'},
-    {name:{en:'Samosa',ar:'سمبوسة',ta:'சமோசா'},category:'Starters & Chinese',image:'assets/menu-samosa.jpg',alt:'Golden samosas with chutney'},
-    {name:{en:'Medu Vada',ar:'ميدو فادا',ta:'மெது வடை'},category:'Tiffin',image:'assets/menu-vada.jpg',alt:'South Indian vada served with chutney'},
-    {name:{en:'Chicken Rolls',ar:'لفائف الدجاج',ta:'சிக்கன் ரோல்ஸ்'},category:'Starters & Chinese',image:'assets/menu-chicken-rolls.jpg',alt:'Golden chicken rolls'},
-    {name:{en:'Grilled Chicken',ar:'دجاج مشوي',ta:'கிரில் சிக்கன்'},category:'Grill & Biryani',image:'assets/menu-grilled-chicken.jpg',alt:'Chettinad grilled chicken with sauces'},
-    {name:{en:'Fish Fry',ar:'سمك مقلي',ta:'மீன் ஃப்ரை'},category:'Curries & Seafood',image:'assets/menu-fish-fry.jpg',alt:'Spiced fish fry with lemon and onion'},
-    {name:{en:'Fresh Juice',ar:'عصير طازج',ta:'புதிய பழச்சாறு'},category:'Drinks',image:'assets/menu-fresh-juice.jpg',alt:'Colourful fresh juices with fruit'},
-    {name:{en:'Herbal Tea',ar:'شاي الأعشاب',ta:'மூலிகை தேநீர்'},category:'Drinks',image:'assets/menu-herbal-tea.jpg',alt:'Herbal tea with lemon and herbs'},
-    {name:{en:'Filter Coffee',ar:'قهوة فلتر',ta:'ஃபில்டர் காபி'},category:'Drinks',image:'assets/menu-filter-coffee.jpg',alt:'Freshly poured coffee in a ceramic cup'}
+    {name:{en:'Chicken Biryani',ar:'برياني الدجاج',ta:'சிக்கன் பிரியாணி'},category:'Grill & Biryani',image:'assets/menu-chicken-biryani.jpg?v=2',alt:'Chicken biryani on a serving platter'},
+    {name:{en:'Mutton Biryani',ar:'برياني لحم الضأن',ta:'மட்டன் பிரியாணி'},category:'Grill & Biryani',image:'assets/menu-mutton-biryani.jpg?v=2',alt:'Mutton biryani with raita'},
+    {name:{en:'Masala Dosa',ar:'ماسالا دوسا',ta:'மசாலா தோசை'},category:'Tiffin',image:'assets/menu-masala-dosa.jpg?v=2',alt:'Golden masala dosa with chutneys'},
+    {name:{en:'Chettinad Chicken',ar:'دجاج شيتيناد',ta:'செட்டிநாடு சிக்கன்'},category:'Curries & Seafood',image:'assets/menu-chettinad-chicken.jpg?v=2',alt:'Chettinad-style chicken on a platter'},
+    {name:{en:'Samosa',ar:'سمبوسة',ta:'சமோசா'},category:'Starters & Chinese',image:'assets/menu-samosa.jpg?v=2',alt:'Golden samosas with chutney'},
+    {name:{en:'Medu Vada',ar:'ميدو فادا',ta:'மெது வடை'},category:'Tiffin',image:'assets/menu-vada.jpg?v=2',alt:'South Indian vada served with chutney'},
+    {name:{en:'Chicken Rolls',ar:'لفائف الدجاج',ta:'சிக்கன் ரோல்ஸ்'},category:'Starters & Chinese',image:'assets/menu-chicken-rolls.jpg?v=2',alt:'Golden chicken rolls'},
+    {name:{en:'Grilled Chicken',ar:'دجاج مشوي',ta:'கிரில் சிக்கன்'},category:'Grill & Biryani',image:'assets/menu-grilled-chicken.jpg?v=2',alt:'Chettinad grilled chicken with sauces'},
+    {name:{en:'Fish Fry',ar:'سمك مقلي',ta:'மீன் ஃப்ரை'},category:'Curries & Seafood',image:'assets/menu-fish-fry.jpg?v=2',alt:'Spiced fish fry with lemon and onion'},
+    {name:{en:'Fresh Juice',ar:'عصير طازج',ta:'புதிய பழச்சாறு'},category:'Drinks',image:'assets/menu-fresh-juice.jpg?v=2',alt:'Colourful fresh juices with fruit'},
+    {name:{en:'Herbal Tea',ar:'شاي الأعشاب',ta:'மூலிகை தேநீர்'},category:'Drinks',image:'assets/menu-herbal-tea.jpg?v=2',alt:'Herbal tea with lemon and herbs'},
+    {name:{en:'Filter Coffee',ar:'قهوة فلتر',ta:'ஃபில்டர் காபி'},category:'Drinks',image:'assets/menu-filter-coffee.jpg?v=2',alt:'Freshly poured coffee in a ceramic cup'}
   ]
 };
