@@ -1,34 +1,8 @@
 /* Our Story slideshow + original ambient South Indian-style music (Web Audio, no files) */
 (function(){
   var slides=[
-    ["st-chai-rain.jpg","Brewed With Soul","Chai That Feels Like Home","شاي يشعرك بدفء البيت"],
-    ["hx-temple-bells.jpg","Rooted in Tradition","Every Meal Is a Ritual","كل وجبة طقسٌ أصيل"],
     ["menu-chicken-biryani.jpg","Chef’s Special","Chicken Biryani Special","برياني الدجاج المميز"],
-    ["st-spice-book.jpg","The Soul of Chettinad","Ancient Spice Wisdom","حكمة التوابل منذ القِدم"],
-    ["hx-river-festival.jpg","Festivals of Light","Every Celebration Deserves a Feast","كل احتفال يستحق وليمة"],
-    ["hx-temple-beach.jpg","Made for Family","Every Table Is a Homecoming","كل مائدة عودةٌ إلى البيت"],
-    ["st-neer-mor.jpg","Cool & Refreshing","Beat the Doha Heat","انتعش في حرّ الدوحة"],
-    ["st-kulfi.jpg","Royal Desserts","A Sweet Royal Ending","ختامٌ ملكيٌّ حلو"],
-    ["hx-gopuram-night.jpg","Heritage on a Plate","Timeless Taste, Lit by Tradition","مذاق خالد يضيئه التراث"],
-    ["hx-taj.jpg","A Royal Indian Welcome","Dine Like Royalty","تناول طعامك كالملوك"],
-    ["st-coffee-beans.jpg","Roasted With Care","Every Cup Starts Here","كل فنجان يبدأ من هنا"],
-    ["hx-sadhya-boat.jpg","A Celebration Feast","Sail Into a Sea of Flavour","أبحر في بحر من النكهات"],
-    ["st-malai-lassi.jpg","Thick & Chilled","Pure Malai Bliss","متعة الملاي الخالصة"],
-    ["st-natural.jpg","Pure & Natural","Nature's Finest, on Your Plate","أجود ما في الطبيعة على طبقك"],
-    ["st-tea-trio.jpg","Herbal Tea Collection","Calm in Every Cup","هدوء في كل كوب"],
-    ["menu-chicken-rolls.jpg","Tea-Time Treat","Crispy Chicken Rolls","لفائف الدجاج المقرمشة"],
-    ["hx-coffee-grinder.jpg","Freshly Ground","Coffee, the Chettinad Way","القهوة على طريقة شيتيناد"],
-    ["hx-festival-lamps.jpg","Festive Every Day","Celebrate Every Bite","احتفل بكل لقمة"],
-    ["st-spiced-tea.jpg","Winter Warmer","Spice in Every Sip","توابل في كل رشفة"],
-    ["hx-herbal-garden.jpg","Garden Fresh","Calm, Brewed Fresh","هدوءٌ يُحضَّر طازجًا"],
-    ["st-pouring-coffee.jpg","Hot & Fresh","Poured With Love","يُسكب بحب"],
-    ["hx-sweets.jpg","Sweet Endings","Life Is Sweeter Here","الحياة أحلى هنا"],
-    ["hx-temple-pond.jpg","Sacred Mornings","Where Every Feast Begins","حيث تبدأ كل وليمة"],
-    ["hx-spice-harvest.jpg","The Soul of Chettinad","Spice Is Our Story","التوابل هي حكايتنا"],
-    ["hx-herbal-pour.jpg","Slow & Soothing","Steeped in Calm","منقوع بالهدوء"],
-    ["hx-kesar-milk.jpg","Saffron & Almond","Golden Warmth in a Clay Cup","دفء ذهبي في كوب من الفخار"],
-    ["hx-juice-splash.jpg","Freshly Pressed","Colour in Every Glass","ألوان في كل كأس"],
-    ["hx-hibiscus-tea.jpg","Bright & Refreshing","A Ruby Sip of Calm","رشفة ياقوتية من الهدوء"]
+    ["menu-chicken-rolls.jpg","Tea-Time Treat","Crispy Chicken Rolls","لفائف الدجاج المقرمشة"]
   ];
   var fx=['fx-zoomin','fx-left','fx-zoomout','fx-right','fx-rise'];
   var grid=document.querySelector('#story .intro-grid');
