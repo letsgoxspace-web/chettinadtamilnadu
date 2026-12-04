@@ -72,3 +72,4 @@ body{overflow-x:hidden}
 .gallery-photo:before{content:'';position:absolute;inset:-24px;background-image:var(--bgimg);background-size:cover;background-position:center;filter:blur(18px) brightness(.5)}
 .gallery-photo img{position:relative;z-index:1;object-fit:contain!important}
 .gallery-card:hover .gallery-photo img,.gallery-photo:hover img{transform:scale(1.03)!important}
+.story-slide img{color:transparent;font-size:0}

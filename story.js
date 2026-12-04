@@ -18,13 +18,18 @@
   var show=document.createElement('div');show.className='story-show';show.setAttribute('aria-label','Our dishes slideshow');
   var track=document.createElement('div');track.className='story-track';show.appendChild(track);
   slides.forEach(function(s,i){var d=document.createElement('div');d.className='story-slide '+fx[i%fx.length];
-    var lz=i<2?'eager':'lazy';d.innerHTML='<img class="bg" src="assets/'+s[0]+'" alt="" aria-hidden="true" loading="'+lz+'"><img class="fg" src="assets/'+s[0]+'" alt="'+s[1]+'" loading="'+lz+'" decoding="async">';track.appendChild(d);});
+    d.innerHTML='<img class="bg" src="assets/'+s[0]+'" alt="" aria-hidden="true"><img class="fg" src="assets/'+s[0]+'" alt="'+s[1]+'">';track.appendChild(d);});
   show.insertAdjacentHTML('beforeend','<div class="story-shade"></div><div class="story-cap"><small>CHETTINAD TAMILNADU · SIGNATURE</small><b></b></div><div class="story-count"><span>01</span> / 10</div><div class="story-dots"></div><div class="story-bar"><i></i></div>');
   grid.parentNode.appendChild(show);
   var els=track.children,cap=show.querySelector('.story-cap b'),num=show.querySelector('.story-count span'),bar=show.querySelector('.story-bar i'),dots=show.querySelector('.story-dots');
   slides.forEach(function(s,i){var b=document.createElement('button');b.setAttribute('aria-label','Show '+s[1]);b.onclick=function(){go(i,true)};dots.appendChild(b);});
   var cur=-1,timer;
   function go(n,user){n=(n+slides.length)%slides.length;
+    var fg=els[n].querySelector('.fg');
+    if(fg&&!(fg.complete&&fg.naturalWidth)){clearTimeout(timer);var tries=(go.t=(go.t||0)+1);
+      if(tries<20){fg.addEventListener('load',function(){go.t=0;go(n,user)},{once:true});timer=setTimeout(function(){go(n,user)},1500);return;}
+      go.t=0;if(!user){return go(n+1)}}
+    go.t=0;
     if(cur>=0){els[cur].classList.remove('on');els[cur].classList.add('was');}
     var prev=cur;cur=n;els[n].classList.remove('was');void els[n].offsetWidth;els[n].classList.add('on');
     cap.classList.add('swap');setTimeout(function(){cap.textContent=slides[n][1];cap.classList.remove('swap')},350);
