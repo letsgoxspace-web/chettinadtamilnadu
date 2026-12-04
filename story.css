@@ -116,3 +116,13 @@ html[dir=rtl] .marquee>div{animation-direction:reverse}
 @media(max-width:680px){.story-cap{bottom:56px!important}.story-cap b{font-size:20px!important}.story-msg{font-size:11px}.story-dots{display:none!important}}
 .story-cap b{transition:opacity .6s,transform .6s}
 .story-cap.swap b,.story-cap.swap .story-msg{opacity:0;transform:translateY(8px)}
+/* v15 mobile: photo on top, message underneath */
+@media(max-width:680px){
+ .story-show{height:calc(56.25vw + 110px)!important;min-height:0!important;background:#0a271d!important}
+ .story-track{inset:0 0 auto 0!important;height:56.25vw}
+ .story-slide .bg{display:none}
+ .story-slide .fg{object-fit:cover!important}
+ .story-shade{display:none}
+ .story-cap{bottom:16px!important;width:92%!important}
+ .story-count{bottom:auto!important;top:calc(56.25vw - 26px)}
+}

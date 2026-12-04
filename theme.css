@@ -153,3 +153,15 @@ html[dir=rtl] .h2-shade{background:linear-gradient(0deg,rgba(4,22,15,.85) 0%,rgb
  .h2-btn{padding:5px 9px}.h2-btn b{font-size:9px}.h2-btn svg{width:13px;height:13px}
  .h2-arrows button{width:24px;height:24px}
 }
+/* v4 mobile: photo on top (no blur bars), text and buttons underneath */
+@media(max-width:680px){
+ .hero2{height:auto!important;min-height:0!important;padding-top:56.25vw;padding-bottom:0;background:#0a271d}
+ .h2-slides{inset:0 0 auto 0;height:56.25vw}
+ .h2-slide{height:56.25vw}
+ .h2-bg{display:none}
+ .h2-img{object-fit:cover!important;object-position:center}
+ .h2-shade{display:none}
+ .h2-copy{position:relative;left:auto;right:auto;bottom:auto;padding:14px 16px 8px;max-width:none}
+ .h2-nav{position:relative;left:auto;right:auto;bottom:auto;padding:4px 16px 16px}
+ .h2-bar{top:calc(56.25vw - 3px);bottom:auto}
+}
