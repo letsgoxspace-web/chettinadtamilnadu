@@ -1,48 +1,62 @@
-/* Full-screen hero: 13 unique photos, each with its own headline, crossfade */
+/* Cinematic home hero: 14 unique images, each with its own motion + centred slogan */
 (function(){
-  var S=[
-    ['hero-06-mutton-biryani.jpg','A taste of Tamil Nadu','Royal Mutton Biryani','Slow-cooked with whole spices, served with cool raita.'],
-    ['menu-chicken-biryani.jpg','Chef’s special','Chicken Biryani Special','Fragrant rice, tender chicken, egg, salna and raita.'],
-    ['menu-fish-fry.jpg','From the coast','Spicy Chettinad Fish Fry','Whole fish marinated in red masala, fried golden.'],
-    ['menu-masala-dosa.jpg','Breakfast classic','Golden Ghee Roast Dosa','Paper-crisp dosa with sambar and three chutneys.'],
-    ['menu-vada.jpg','Morning favourite','Crispy Medu Vada','Hot lentil vadas with sambar and fresh chutneys.'],
-    ['menu-samosa.jpg','Evening snack','Hot Golden Samosa','Crisp pastry, spiced filling, mint and tomato chutney.'],
-    ['menu-chicken-rolls.jpg','Tea-time treat','Crispy Chicken Rolls','Golden rolls packed with spiced chicken.'],
-    ['hero-08-spice-selection.jpg','The secret of Chettinad','Hand-Picked Spices','Freshly roasted and ground in our kitchen every day.'],
-    ['menu-filter-coffee.jpg','Freshly brewed','Strong Filter Coffee','Rich South Indian coffee to start your day.'],
-    ['hero-03-coffee-beans.jpg','Roasted with care','Premium Coffee Beans','Dark and medium roasts for the perfect cup.'],
-    ['menu-herbal-tea.jpg','Warm & soothing','Spiced Herbal Tea','Cinnamon, star anise and cardamom in every sip.'],
-    ['hero-02-herbal-tea.jpg','Garden fresh','Herbal Garden Tea','Calming herbs, honey and lemon.'],
-    ['menu-fresh-juice.jpg','Cool & refreshing','Fresh Fruit Juices','Squeezed fresh for you, every day.'],
-    ['hero-01-spiced-tea.jpg','Winter warmer','Spiced Fruit Tea','Cinnamon, clove and orange, served hot.'],
-    ['hero-05-pouring-coffee.jpg','Hot & fresh','Freshly Poured Coffee','Brewed strong and served steaming hot.']
+  var S=[ // img, eyebrow, slogan, alt, motion{from,to,origin}, mobile focus, read-more target
+    ['hx-chola-city','A Taste of Tamil Nadu','Born in the Land of Kings','Ancient Chola temple city on a river at sunset',{f:'scale(1.16) translate(2%,1%)',t:'scale(1.02) translate(-1%,0)'},'62% 50%','#story'],
+    ['hx-banana-leaf-feast','Authentic Chettinad Flavours','One Leaf. A Hundred Flavours.','South Indian banana leaf meal with idli, dosa, vada, rice and curries',{f:'scale(1.02)',t:'scale(1.14)',o:'50% 60%'},'45% 55%','#menu'],
+    ['hero-06-mutton-biryani','Slow-Cooked Since Dawn','Biryani Worth the Wait','Mutton biryani in a copper pot with raita',{f:'scale(1.1) translateX(-3%)',t:'scale(1.1) translateX(2%)'},'50% 55%','#menu'],
+    ['hx-temple-bells','Rooted in Tradition','Every Meal Is a Ritual','Carved temple corridor with bronze bells in morning light',{f:'scale(1.18)',t:'scale(1.04)',o:'30% 30%'},'35% 40%','#story'],
+    ['menu-fish-fry','From the Coast','Fire, Spice & the Sea','Spicy Chettinad fish fry with lemon and onion rings',{f:'scale(1.06) translate(0,3%)',t:'scale(1.12) translate(0,-2%)'},'50% 55%','#menu'],
+    ['hx-temple-beach','Made for Family','Every Table Is a Homecoming','Tamil family walking on a beach by a temple at sunrise',{f:'scale(1.12) translateX(2.5%)',t:'scale(1.12) translateX(-2.5%)'},'25% 60%','#story'],
+    ['menu-masala-dosa','Breakfast Classic','Golden. Crisp. Unforgettable.','Ghee roast dosa with sambar and chutneys on a banana leaf',{f:'scale(1.0) rotate(-0.6deg)',t:'scale(1.1) rotate(0deg)',o:'60% 50%'},'58% 50%','#menu'],
+    ['hx-gopuram-night','Heritage on a Plate','Timeless Taste, Lit by Tradition','Illuminated temple tower under a full moon',{f:'scale(1.15) translateY(3%)',t:'scale(1.05) translateY(-1%)',o:'50% 20%'},'50% 30%','#story'],
+    ['hx-masala-chai','Brewed With Soul','Chai That Feels Like Home','Tea seller pouring hot masala chai on a misty evening',{f:'scale(1.08) translate(-2%,1%)',t:'scale(1.15) translate(1%,-1%)'},'45% 45%','#menu'],
+    ['menu-vada','Morning Favourite','Crunch Into Tradition','Crispy medu vada with sambar and chutneys',{f:'scale(1.14)',t:'scale(1.03)',o:'65% 60%'},'62% 55%','#menu'],
+    ['hx-sadhya-boat','A Celebration Feast','Sail Into a Sea of Flavour','Banana leaf boat filled with a South Indian feast on backwaters',{f:'scale(1.1) translateX(-2%)',t:'scale(1.04) translateX(1.5%)'},'45% 60%','#menu'],
+    ['hx-sweets','Sweet Endings','Life Is Sweeter Here','Platter of colourful Indian sweets with candles',{f:'scale(1.03) translateY(-2%)',t:'scale(1.13) translateY(1%)',o:'50% 50%'},'50% 50%','#menu'],
+    ['hx-festival-lamps','Festive Every Day','Celebrate Every Bite','Rows of oil lamps glowing in front of a temple',{f:'scale(1.2)',t:'scale(1.06)',o:'50% 80%'},'50% 55%','#story'],
+    ['hx-doha-skyline','Now Serving Bin Omran, Doha','Tamil Nadu, Served in Doha','Doha skyline across the bay at sunset',{f:'scale(1.06) translateX(2%)',t:'scale(1.12) translateX(-1%)',o:'70% 50%'},'60% 50%','#contact']
   ];
-  var box=document.getElementById('h2Slides');if(!box)return;
-  var title=document.getElementById('h2Title'),sub=document.getElementById('h2Sub'),scr=document.getElementById('h2Script'),
-      num=document.getElementById('h2Num'),dots=document.getElementById('h2Dots'),bar=document.getElementById('h2Bar'),copy=document.querySelector('.h2-copy');
-  document.getElementById('h2Total').textContent=String(S.length).padStart(2,'0');
-  S.forEach(function(s,i){var d=document.createElement('div');d.className='h2-slide';
-    d.innerHTML='<img class="h2-bg" src="assets/'+s[0]+'" alt="" aria-hidden="true"'+(i>1?' loading="lazy"':'')+'><img class="h2-img" src="assets/'+s[0]+'" alt="'+s[2]+'"'+(i>1?' loading="lazy"':'')+'>';
-    box.appendChild(d);
-    var b=document.createElement('button');b.setAttribute('aria-label','Show '+s[2]);b.onclick=function(){go(i)};dots.appendChild(b);});
-  // warm the cache for all photos so every slide is ready
-  setTimeout(function(){S.forEach(function(s){var im=new Image();im.src='assets/'+s[0];});},1500);
-  var els=box.children,cur=-1,t,DUR=6500;
+  var stage=document.getElementById('hxStage');if(!stage)return;
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,DUR=7000,cur=-1,t,paused=false;
+  var ey=document.getElementById('hxEyebrow'),sl=document.getElementById('hxSlogan'),more=document.getElementById('hxMore'),
+      num=document.getElementById('hxNum'),dots=document.getElementById('hxDots'),bar=document.getElementById('hxBar'),
+      copy=document.querySelector('.hx-copy'),pauseBtn=document.getElementById('hxPause');
+  document.getElementById('hxTotal').textContent=String(S.length).padStart(2,'0');
+  S.forEach(function(s,i){
+    var d=document.createElement('figure');d.className='hx-slide';d.setAttribute('aria-hidden','true');
+    d.style.setProperty('--from',s[4].f);d.style.setProperty('--to',s[4].t);d.style.setProperty('--origin',s[4].o||'50% 50%');d.style.setProperty('--mpos',s[5]);
+    var src='assets/'+s[0]+'.jpg',sm='assets/'+s[0]+'-sm.jpg';
+    d.dataset.srcset=sm+' 900w, '+src+' 1672w';d.dataset.src=src;d.dataset.alt=s[3];
+    stage.appendChild(d);
+    var b=document.createElement('button');b.setAttribute('role','tab');b.setAttribute('aria-label','Slide '+(i+1)+': '+s[2]);b.onclick=function(){go(i)};dots.appendChild(b);
+  });
+  var els=stage.children;
+  function load(n){var d=els[(n+S.length)%S.length];if(d.firstChild)return;
+    var im=new Image();im.decoding='async';im.sizes='100vw';im.srcset=d.dataset.srcset;im.src=d.dataset.src;im.alt=d.dataset.alt;
+    if(n===0)im.fetchPriority='high';d.appendChild(im);}
   function go(n){n=(n+S.length)%S.length;if(n===cur)return;
+    load(n);load(n+1);
     var prev=cur;cur=n;
-    if(prev>=0){els[prev].classList.remove('on');els[prev].classList.add('off');var p=els[prev];setTimeout(function(){p.classList.remove('off')},1300);}
-    els[n].classList.add('on');
+    if(prev>=0){var p=els[prev];p.classList.remove('on');p.classList.add('off');p.setAttribute('aria-hidden','true');setTimeout(function(){p.classList.remove('off')},1600);}
+    var e=els[n];e.classList.remove('on');void e.offsetWidth;e.classList.add('on');e.setAttribute('aria-hidden','false');
     copy.classList.remove('show');
-    setTimeout(function(){scr.textContent=S[n][1];title.textContent=S[n][2];sub.textContent=S[n][3];copy.classList.add('show');},prev<0?0:450);
+    setTimeout(function(){ey.textContent=S[n][1];sl.textContent=S[n][2];more.href=S[n][6];copy.classList.add('show')},prev<0?60:500);
     num.textContent=String(n+1).padStart(2,'0');
-    [].forEach.call(dots.children,function(d,i){d.setAttribute('aria-current',i===n)});
-    bar.classList.remove('run');void bar.offsetWidth;bar.classList.add('run');
-    clearTimeout(t);t=setTimeout(function(){go(cur+1)},DUR);}
-  document.getElementById('h2Prev').onclick=function(){go(cur-1)};
-  document.getElementById('h2Next').onclick=function(){go(cur+1)};
-  var sx=null,hero=box.parentNode;
+    [].forEach.call(dots.children,function(d,i){d.setAttribute('aria-selected',i===n)});
+    bar.classList.remove('run');void bar.offsetWidth;if(!paused)bar.classList.add('run');
+    clearTimeout(t);if(!paused)t=setTimeout(function(){go(cur+1)},DUR);}
+  function setPaused(p){paused=p;pauseBtn.textContent=p?'▶':'❚❚';pauseBtn.setAttribute('aria-label',p?'Play slideshow':'Pause slideshow');
+    clearTimeout(t);bar.classList.remove('run');if(!p){void bar.offsetWidth;bar.classList.add('run');t=setTimeout(function(){go(cur+1)},DUR);}}
+  document.getElementById('hxPrev').onclick=function(){go(cur-1)};
+  document.getElementById('hxNext').onclick=function(){go(cur+1)};
+  pauseBtn.onclick=function(){setPaused(!paused)};
+  var hero=stage.parentNode,sx=null;
   hero.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});
-  hero.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)go(cur+(dx<0?1:-1));sx=null});
-  document.addEventListener('keydown',function(e){if(e.target.closest&&e.target.closest('input,textarea'))return;if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1)});
-  go(0);
+  hero.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>45)go(cur+(dx<0?1:-1));sx=null});
+  hero.addEventListener('keydown',function(e){if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1)});
+  document.addEventListener('visibilitychange',function(){if(document.hidden){clearTimeout(t)}else if(!paused){t=setTimeout(function(){go(cur+1)},DUR)}});
+  // gentle scroll parallax on the stage
+  if(!reduce){var tk=false;addEventListener('scroll',function(){if(tk)return;tk=true;requestAnimationFrame(function(){tk=false;var y=Math.min(scrollY,innerHeight);stage.style.transform='translateY('+(y*0.25)+'px)';copy.style.transform='translateY('+(y*0.12)+'px)';copy.style.opacity=String(Math.max(0,1-y/(innerHeight*0.7)))})},{passive:true});}
+  if(reduce)setPaused(true);
+  go(0);if(reduce)setPaused(true);
 })();

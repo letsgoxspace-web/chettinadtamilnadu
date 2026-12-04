@@ -1,28 +1,26 @@
 /* Our Story slideshow + original ambient South Indian-style music (Web Audio, no files) */
 (function(){
   var slides=[
-    ['story-10.jpg','From the Land of the Cholas','Our recipes carry centuries of Tamil heritage.'],
-    ['story-02.jpg','A Feast on Every Leaf','Idli, dosa, vada, rice and curries, served with love.'],
+    ['st-temple-pond.jpg','Where Our Story Begins','Temples, lotus ponds and the flavours of home.'],
     ['menu-chicken-biryani.jpg','Chicken Biryani Special','Slow-cooked, fragrant and full of Chettinad spice.'],
-    ['story-04.jpg','Rooted in Tradition','Every meal begins with respect for our roots.'],
-    ['story-16.jpg','Ancient Spice Wisdom','Hand-picked herbs and spices, ground fresh every day.'],
-    ['menu-fish-fry.jpg','Spicy Chettinad Fish Fry','Coastal flavours, fried golden and crisp.'],
-    ['story-07.jpg','Family is Everything','Come together, share a meal, make memories.'],
-    ['story-11.jpg','A Banana Leaf Celebration','The grand South Indian sadhya experience.'],
-    ['menu-vada.jpg','Crispy Medu Vada','Golden, fluffy and served hot with chutneys.'],
-    ['story-15.jpg','Chai in the Rain','Nothing warms the soul like a hot cup of tea.'],
-    ['story-09.jpg','Our Famous Masala Chai','Brewed strong, poured with a smile.'],
-    ['story-06.jpg','Calm in Every Cup','Soothing herbal teas made fresh for you.'],
-    ['story-18.jpg','Herbal Tea Collection','Mint, ginger and chamomile for every mood.'],
+    ['st-spice-book.jpg','Ancient Spice Wisdom','Recipes passed down, spices ground fresh daily.'],
+    ['st-chai-rain.jpg','Chai in the Rain','Nothing warms the soul like a hot cup of tea.'],
     ['menu-chicken-rolls.jpg','Crispy Chicken Rolls','The perfect tea-time snack.'],
-    ['story-08.jpg','Cool Neer Mor','Spiced buttermilk to beat the Doha heat.'],
-    ['story-12.jpg','Thick Malai Lassi','Creamy, chilled and topped with dry fruits.'],
-    ['story-13.jpg','Mango Lassi','Sweet mango blended with fresh yogurt.'],
-    ['story-01.jpg','Kesar Badam Milk','Saffron and almonds in a traditional clay cup.'],
-    ['story-14.jpg','Matka Kulfi & Rabri','A royal Indian dessert to end your meal.'],
-    ['story-03.jpg','Pure & Natural','Only natural ingredients, never shortcuts.'],
-    ['story-05.jpg','Taste of Royal India','Flavours fit for kings, served every day.'],
-    ['story-17.jpg','Now Serving Doha','Authentic Tamil taste in Bin Omran, Qatar.']
+    ['st-natural.jpg','Pure & Natural','Only natural ingredients, never shortcuts.'],
+    ['st-river-festival.jpg','Festivals of Light','Every celebration deserves a feast.'],
+    ['st-tea-trio.jpg','Herbal Tea Collection','Mint, ginger and chamomile for every mood.'],
+    ['st-neer-mor.jpg','Cool Neer Mor','Spiced buttermilk to beat the Doha heat.'],
+    ['st-taj.jpg','Taste of Royal India','Flavours fit for kings, served every day.'],
+    ['st-mango-lassi.jpg','Mango Lassi','Sweet mango blended with fresh yogurt.'],
+    ['st-herbal-pour.jpg','Calm in Every Cup','Soothing herbal teas brewed fresh for you.'],
+    ['st-malai-lassi.jpg','Thick Malai Lassi','Creamy, chilled and topped with dry fruits.'],
+    ['st-coffee-beans.jpg','Roasted With Care','Rich beans for the perfect filter coffee.'],
+    ['st-kesar-milk.jpg','Kesar Badam Milk','Saffron and almonds in a traditional clay cup.'],
+    ['st-pouring-coffee.jpg','Freshly Poured Coffee','Brewed strong and served steaming hot.'],
+    ['st-kulfi.jpg','Matka Kulfi & Rabri','A royal dessert to end your meal.'],
+    ['st-spiced-tea.jpg','Spiced Fruit Tea','Cinnamon, clove and orange, served hot.'],
+    ['st-gulab-jamun.jpg','Warm Gulab Jamun','Soft, golden and soaked in syrup.'],
+    ['st-hibiscus-tea.jpg','Hibiscus & Orange Tea','A bright, refreshing infusion.']
   ];
   var fx=['fx-zoomin','fx-left','fx-zoomout','fx-right','fx-rise'];
   var grid=document.querySelector('#story .intro-grid');

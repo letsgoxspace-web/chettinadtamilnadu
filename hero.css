@@ -1,0 +1,75 @@
+/* ===== Cinematic home hero ===== */
+.hero2{display:none!important}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand-name{display:grid;font:600 17px/1 'Cormorant Garamond',Georgia,serif;letter-spacing:.06em;color:#f4ecd9;text-transform:uppercase}
+.brand-name small{font:500 8px/1.6 var(--sans);letter-spacing:.32em;color:#d8b56a;margin-top:4px}
+@media(max-width:900px){.brand-name{display:none}}
+.hx{position:relative;height:calc(100vh - 146px);height:calc(100svh - 146px);min-height:520px;overflow:hidden;background:#141210;color:#fff;isolation:isolate}
+.hx-h1{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hx-stage{position:absolute;inset:-6% 0 0 0;will-change:transform}
+.hx-slide{position:absolute;inset:0;margin:0;opacity:0;transition:opacity 1.5s cubic-bezier(.4,0,.2,1)}
+.hx-slide.on{opacity:1;z-index:2}
+.hx-slide.off{opacity:0;z-index:1;transition-duration:1.5s}
+.hx-slide img{width:100%;height:100%;object-fit:cover;display:block;transform:var(--from);transform-origin:var(--origin)}
+.hx-slide.on img{animation:hxmove 8.6s cubic-bezier(.25,.1,.25,1) forwards}
+.hx-slide.off img{transform:var(--to)}
+@keyframes hxmove{from{transform:var(--from)}to{transform:var(--to)}}
+.hx-veil{position:absolute;inset:0;z-index:3;pointer-events:none;background:
+ radial-gradient(ellipse 60% 45% at 50% 50%,rgba(16,13,10,.55) 0%,rgba(16,13,10,.25) 55%,rgba(16,13,10,0) 80%),
+ linear-gradient(180deg,rgba(16,13,10,.45) 0%,rgba(16,13,10,0) 22%,rgba(16,13,10,0) 70%,rgba(16,13,10,.75) 100%)}
+.hx-copy{position:absolute;z-index:4;left:50%;top:50%;width:min(860px,88vw);margin:0;text-align:center;translate:-50% -50%;will-change:transform,opacity}
+.hx-eyebrow{display:inline-flex;align-items:center;gap:14px;font:500 11px/1 'Cinzel',serif;letter-spacing:.34em;text-transform:uppercase;color:#e8c77f}
+.hx-eyebrow:before,.hx-eyebrow:after{content:'';width:34px;height:1px;background:linear-gradient(90deg,transparent,#d8b56a)}
+.hx-eyebrow:after{transform:scaleX(-1)}
+.hx-slogan{margin:18px 0 26px;font:500 clamp(34px,5.2vw,74px)/1.04 'Cormorant Garamond',Georgia,serif;letter-spacing:.01em;color:#fffaf0;text-shadow:0 2px 30px rgba(0,0,0,.55)}
+.hx-actions{display:flex;justify-content:center;align-items:center;gap:22px;flex-wrap:wrap}
+.hx-cta{padding:13px 28px;border-radius:2px;background:#d8b56a;color:#17120c;font:600 11px var(--sans);letter-spacing:.22em;text-transform:uppercase;transition:background .25s,transform .25s}
+.hx-cta:hover{background:#f1d491;transform:translateY(-2px)}
+.hx-more{color:#f4ecd9;font:500 12px var(--sans);letter-spacing:.16em;text-transform:uppercase;border-bottom:1px solid rgba(232,199,127,.7);padding-bottom:4px}
+.hx-more:hover{color:#f1d491}
+.hx-more span{display:inline-block;transition:transform .25s}.hx-more:hover span{transform:translateX(4px)}
+.hx-eyebrow,.hx-slogan,.hx-actions{opacity:0;transform:translateY(12px);transition:opacity .8s ease,transform .8s ease}
+.hx-copy.show .hx-eyebrow{opacity:1;transform:none}
+.hx-copy.show .hx-slogan{opacity:1;transform:none;transition-delay:.12s}
+.hx-copy.show .hx-actions{opacity:1;transform:none;transition-delay:.26s}
+.hx-foot{position:absolute;z-index:5;left:clamp(18px,4vw,56px);right:clamp(18px,4vw,56px);bottom:22px;display:flex;align-items:center;gap:18px;font:500 11px var(--sans);letter-spacing:.08em}
+.hx-wa{display:inline-flex;align-items:center;gap:7px;color:#f4ecd9;padding:6px 12px;border:1px solid rgba(37,211,102,.6);border-radius:30px;background:rgba(16,13,10,.35);backdrop-filter:blur(4px)}
+.hx-wa svg{width:14px;height:14px;fill:#25d366}
+.hx-wa:hover{background:rgba(37,211,102,.18)}
+.hx-site{color:#cfc3a8;letter-spacing:.2em;text-transform:uppercase;font-size:9px}
+.hx-ctrl{margin-left:auto;display:flex;align-items:center;gap:10px}
+.hx-count{font:500 11px 'Cinzel',serif;color:#cfc3a8;margin-right:6px}.hx-count b{color:#fff;font-size:13px}
+.hx-dots{display:flex;gap:5px;margin-right:8px}
+.hx-dots button{width:6px;height:6px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.35);cursor:pointer;transition:all .35s}
+.hx-dots button[aria-selected=true]{width:20px;border-radius:3px;background:#e8c77f}
+.hx-ctrl>button{width:30px;height:30px;border-radius:50%;border:1px solid rgba(232,199,127,.55);background:rgba(16,13,10,.35);color:#fff;cursor:pointer;font-size:13px;line-height:1}
+.hx-ctrl>button:hover,.hx-ctrl>button:focus-visible{background:#d8b56a;color:#17120c;outline:none}
+.hx-dots button:focus-visible{outline:2px solid #f1d491;outline-offset:2px}
+.hx-bar{position:absolute;z-index:5;left:0;right:0;bottom:0;height:2px;background:rgba(255,255,255,.12)}
+.hx-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#b8913f,#f1d491)}
+.hx-bar i.run{animation:hxbar 7s linear forwards}
+@keyframes hxbar{to{width:100%}}
+/* tablet */
+@media(max-width:1024px){.hx-site{display:none}.hx-dots button{width:5px;height:5px}}
+/* mobile */
+@media(max-width:680px){
+ .hx{height:calc(100svh - 116px);min-height:540px}
+ .hx-stage{inset:0}
+ .hx-slide img{object-position:var(--mpos)}
+ .hx-veil{background:radial-gradient(ellipse 90% 40% at 50% 50%,rgba(16,13,10,.6),rgba(16,13,10,.2) 70%,rgba(16,13,10,0)),linear-gradient(180deg,rgba(16,13,10,.35),rgba(16,13,10,0) 25%,rgba(16,13,10,0) 65%,rgba(16,13,10,.85))}
+ .hx-eyebrow{font-size:9px;letter-spacing:.24em;gap:8px}.hx-eyebrow:before,.hx-eyebrow:after{width:18px}
+ .hx-slogan{font-size:clamp(30px,9vw,40px);margin:14px 0 20px}
+ .hx-cta{padding:11px 20px;font-size:10px}.hx-more{font-size:10px}
+ .hx-foot{flex-wrap:wrap;bottom:14px;gap:10px;justify-content:center}
+ .hx-ctrl{margin:0;width:100%;justify-content:center}
+ .hx-dots{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+ .hx-slide{transition:opacity .4s linear}
+ .hx-slide.on img{animation:none;transform:none}
+ .hx-eyebrow,.hx-slogan,.hx-actions{transition:none;transform:none}
+ .hx-bar i.run{animation:none}
+}
+/* keep clear of the floating Music and Chat buttons */
+.hx-foot{left:clamp(150px,12vw,190px);right:clamp(170px,13vw,200px)}
+@media(max-width:680px){.hx-foot{left:12px;right:12px;bottom:72px}.hx-copy{top:46%}}
