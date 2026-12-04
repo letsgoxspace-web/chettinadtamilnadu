@@ -11,7 +11,7 @@ window.SITE_CONFIG = {
   hours: '24 hours, 7 days',
   delivery: 'Free delivery',
   directionsUrl: 'https://www.google.com/maps/dir/?api=1&destination=Chettinad+Tamilnadu+Restaurant%2C+Al+Yarmouk+St%2C+Doha&destination_place_id=ChIJVarNdCTbRT4RNf-63tRXyyA',
-  mapEmbedUrl: 'https://maps.google.com/maps?q=Chettinad+Tamilnadu+Restaurant,+Al+Yarmouk+St,+Bin+Omran,+Doha,+Qatar&ll=25.2994066,51.4981153&z=17&hl=en&output=embed',
+  mapEmbedUrl: 'https://maps.google.com/maps?q=Chettinad%20Tamilnadu%20Restaurant%2C%20Al%20Yarmouk%20St%2C%20Doha%2C%20Qatar&z=17&hl=en&output=embed',
   mapUrl: 'https://www.google.com/maps/search/?api=1&query=Chettinad+Tamilnadu+Restaurant&query_place_id=ChIJVarNdCTbRT4RNf-63tRXyyA',
   geo: {lat: 25.2994066, lng: 51.4981153},
   announcement: '24 hours, 7 days · Free delivery',
