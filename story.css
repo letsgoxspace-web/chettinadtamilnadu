@@ -63,3 +63,12 @@ body{overflow-x:hidden}
 @keyframes s-inright{from{transform:translateX(-3%) scale(.95)}to{transform:none}}
 @keyframes s-inrise{from{transform:translateY(3%) scale(.95)}to{transform:none}}
 .story-shade{background:linear-gradient(0deg,rgba(14,9,5,.75),transparent 30%)}
+/* v5: no cropping anywhere — hero slider + gallery show whole photos over a blurred fill */
+.hero-blur{position:absolute;inset:-50px;background-size:cover;background-position:center;filter:blur(30px) brightness(.55) saturate(1.15);transition:background-image .6s}
+.hero-image{background-size:contain!important;background-repeat:no-repeat!important;background-position:right center!important;transform:none!important}
+.hero-image.fade{transform:none!important}
+@media(max-width:900px){.hero-image{background-position:center 40%!important}}
+.gallery-photo{position:relative;background:#1a120c!important}
+.gallery-photo:before{content:'';position:absolute;inset:-24px;background-image:var(--bgimg);background-size:cover;background-position:center;filter:blur(18px) brightness(.5)}
+.gallery-photo img{position:relative;z-index:1;object-fit:contain!important}
+.gallery-card:hover .gallery-photo img,.gallery-photo:hover img{transform:scale(1.03)!important}

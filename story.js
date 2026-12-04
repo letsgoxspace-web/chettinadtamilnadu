@@ -78,4 +78,13 @@
   btn.onclick=function(){playing?stop():start();btn.setAttribute('aria-pressed',playing);btn.querySelector('.mt').textContent=playing?'MUSIC OFF':'MUSIC ON';
     btn.setAttribute('aria-label',playing?'Pause background music':'Play background music');};
   document.addEventListener('visibilitychange',function(){if(document.hidden&&playing&&ctx)ctx.suspend();else if(!document.hidden&&playing&&ctx)ctx.resume();});
+
+  // ---- No-crop hero: blurred copy behind the full photo ----
+  var hero=document.getElementById('heroImage');
+  if(hero){var hb=document.createElement('div');hb.className='hero-blur';hero.parentNode.insertBefore(hb,hero);
+    var sync=function(){hb.style.backgroundImage=hero.style.backgroundImage};sync();
+    new MutationObserver(sync).observe(hero,{attributes:true,attributeFilter:['style']});}
+  // ---- No-crop gallery: blurred fill behind each photo ----
+  function galFill(){[].forEach.call(document.querySelectorAll('.gallery-photo'),function(ph){var im=ph.querySelector('img');if(im&&!ph.dataset.bg){ph.dataset.bg=1;ph.style.setProperty('--bgimg','url("'+im.getAttribute('src')+'")');}});}
+  galFill();var gg=document.getElementById('gallery')||document.body;new MutationObserver(galFill).observe(gg,{childList:true,subtree:true});
 })();
