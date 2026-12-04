@@ -3,19 +3,9 @@
   var slides=[
     ['st-temple-pond.jpg','Where Our Story Begins','Temples, lotus ponds and the flavours of home.'],
     ['menu-chicken-biryani.jpg','Chicken Biryani Special','Slow-cooked, fragrant and full of Chettinad spice.'],
-    ['st-spice-book.jpg','Ancient Spice Wisdom','Recipes passed down, spices ground fresh daily.'],
-    ['st-chai-rain.jpg','Chai in the Rain','Nothing warms the soul like a hot cup of tea.'],
     ['menu-chicken-rolls.jpg','Crispy Chicken Rolls','The perfect tea-time snack.'],
-    ['st-natural.jpg','Pure & Natural','Only natural ingredients, never shortcuts.'],
-    ['st-tea-trio.jpg','Herbal Tea Collection','Mint, ginger and chamomile for every mood.'],
-    ['st-neer-mor.jpg','Cool Neer Mor','Spiced buttermilk to beat the Doha heat.'],
     ['st-herbal-pour.jpg','Calm in Every Cup','Soothing herbal teas brewed fresh for you.'],
-    ['st-malai-lassi.jpg','Thick Malai Lassi','Creamy, chilled and topped with dry fruits.'],
-    ['st-coffee-beans.jpg','Roasted With Care','Rich beans for the perfect filter coffee.'],
     ['st-kesar-milk.jpg','Kesar Badam Milk','Saffron and almonds in a traditional clay cup.'],
-    ['st-pouring-coffee.jpg','Freshly Poured Coffee','Brewed strong and served steaming hot.'],
-    ['st-kulfi.jpg','Matka Kulfi & Rabri','A royal dessert to end your meal.'],
-    ['st-spiced-tea.jpg','Spiced Fruit Tea','Cinnamon, clove and orange, served hot.'],
     ['st-gulab-jamun.jpg','Warm Gulab Jamun','Soft, golden and soaked in syrup.'],
     ['st-hibiscus-tea.jpg','Hibiscus & Orange Tea','A bright, refreshing infusion.']
   ];

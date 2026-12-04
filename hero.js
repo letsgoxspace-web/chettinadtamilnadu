@@ -1,11 +1,25 @@
 /* Cinematic home hero: 14 unique images, each with its own motion + centred slogan */
 (function(){
   var S=[ // img, eyebrow, slogan, alt, motion, mobile focus, read-more target
-    ['hx-chola-city','A Taste of Tamil Nadu','Born in the Land of Kings','Ancient Chola temple city on a river at sunset',{f:'scale(1.16) translate(2%,1%)',t:'scale(1.02) translate(-1%,0)'},'62% 50%','#story'],
-    ['hx-mutton-biryani','Slow-Cooked Since Dawn','Biryani Worth the Wait','Mutton biryani in a copper pot with raita',{f:'scale(1.1) translateX(-3%)',t:'scale(1.1) translateX(2%)'},'40% 55%','#menu'],
-    ['hx-river-festival','Festivals of Light','Every Celebration Deserves a Feast','Riverside festival with lamps, fruit offerings and marigolds at sunrise',{f:'scale(1.16)',t:'scale(1.03)',o:'70% 45%'},'65% 50%','#story'],
+    ['hx-chola-city','A Taste of Tamil Nadu','Born in the Land of Kings','Ancient Chola temple city on a river at sunset',{f:'scale(1.16) translate(2%,1%)',t:'scale(1.02) translate(-1%,0)',o:'50% 50%'},'62% 50%','#story'],
+    ['hx-banana-leaf-feast','Authentic Chettinad Flavours','One Leaf. A Hundred Flavours.','South Indian banana leaf meal with idli, dosa, vada, rice and curries',{f:'scale(1.02)',t:'scale(1.14)',o:'50% 60%'},'45% 55%','#menu'],
+    ['hx-mutton-biryani','Slow-Cooked Since Dawn','Biryani Worth the Wait','Mutton biryani in a copper pot with raita',{f:'scale(1.1) translateX(-3%)',t:'scale(1.1) translateX(2%)',o:'50% 50%'},'40% 55%','#menu'],
+    ['st-chai-rain','Brewed With Soul','Chai That Feels Like Home','Tea seller pouring hot chai on a rainy evening',{f:'scale(1.08) translate(-2%,1%)',t:'scale(1.15) translate(1%,-1%)',o:'40% 50%'},'40% 50%','#menu'],
+    ['st-spice-book','The Soul of Chettinad','Ancient Spice Wisdom','Herbs and spices in bowls around an old recipe book',{f:'scale(1.15)',t:'scale(1.03)',o:'50% 70%'},'50% 60%','#story'],
+    ['hx-river-festival','Festivals of Light','Every Celebration Deserves a Feast','Riverside festival with lamps and fruit offerings at sunrise',{f:'scale(1.04) translateX(2%)',t:'scale(1.12) translateX(-2%)',o:'70% 45%'},'65% 50%','#story'],
+    ['st-neer-mor','Cool & Refreshing','Beat the Doha Heat','Two glasses of spiced buttermilk with mint and cumin',{f:'scale(1.12) translateY(-2%)',t:'scale(1.02) translateY(1%)',o:'60% 50%'},'70% 50%','#menu'],
+    ['st-kulfi','Royal Desserts','A Sweet Royal Ending','Matka kulfi in clay pots with saffron and pistachio',{f:'scale(1.0) rotate(-0.6deg)',t:'scale(1.1) rotate(0deg)',o:'50% 50%'},'50% 50%','#menu'],
+    ['hx-taj','A Royal Indian Welcome','Dine Like Royalty','The Taj Mahal under a full moon reflected in water',{f:'scale(1.12) translateY(-2%)',t:'scale(1.02) translateY(1%)',o:'50% 40%'},'50% 45%','#contact'],
     ['hx-mango-lassi','Cool & Creamy','Sip the Sunshine','Two glasses of mango lassi topped with nuts and saffron',{f:'scale(1.04) translateY(2%)',t:'scale(1.13) translateY(-1%)',o:'55% 50%'},'55% 50%','#menu'],
-    ['hx-taj','A Royal Indian Welcome','Dine Like Royalty','The Taj Mahal under a full moon reflected in water',{f:'scale(1.12) translateY(-2%)',t:'scale(1.02) translateY(1%)',o:'50% 40%'},'50% 45%','#contact']
+    ['st-coffee-beans','Roasted With Care','Every Cup Starts Here','Dark and medium coffee beans with steel scoops in a sack',{f:'scale(1.18)',t:'scale(1.04)',o:'50% 50%'},'50% 50%','#menu'],
+    ['st-malai-lassi','Thick & Chilled','Pure Malai Bliss','Malai lassi in clay cups topped with dry fruits',{f:'scale(1.06) translateX(-2%)',t:'scale(1.12) translateX(1.5%)',o:'45% 50%'},'45% 50%','#menu'],
+    ['st-natural','Pure & Natural',"Nature's Finest, on Your Plate",'Herbs, salts and flower jars on a rustic wooden table',{f:'scale(1.1) translateX(2.5%)',t:'scale(1.1) translateX(-2.5%)',o:'50% 50%'},'50% 50%','#story'],
+    ['st-tea-trio','Herbal Tea Collection','Calm in Every Cup','Three herbal teas with mint, ginger and chamomile',{f:'scale(1.03) translateY(-2%)',t:'scale(1.13) translateY(1%)',o:'50% 50%'},'50% 50%','#menu'],
+    ['hx-coffee-grinder','Freshly Ground','Coffee, the Chettinad Way','Coffee grinder, beans and a cup of black coffee',{f:'scale(1.06) translate(0,3%)',t:'scale(1.12) translate(0,-2%)',o:'50% 50%'},'55% 55%','#menu'],
+    ['st-spiced-tea','Winter Warmer','Spice in Every Sip','Spiced fruit tea with cinnamon, star anise and orange',{f:'scale(1.14)',t:'scale(1.03)',o:'50% 45%'},'50% 45%','#menu'],
+    ['hx-herbal-garden','Garden Fresh','Calm, Brewed Fresh','Herbal tea with honey, lavender and fresh mint',{f:'scale(1.0) rotate(0.5deg)',t:'scale(1.1) rotate(0deg)',o:'60% 50%'},'58% 50%','#menu'],
+    ['st-pouring-coffee','Hot & Fresh','Poured With Love','Coffee being poured into a white cup with beans',{f:'scale(1.08) translateX(2%)',t:'scale(1.14) translateX(-1%)',o:'45% 50%'},'45% 50%','#menu'],
+    ['hx-doha-skyline','Now Serving Bin Omran, Doha','Tamil Nadu, Served in Doha','Doha skyline across the bay at sunset',{f:'scale(1.06) translateX(2%)',t:'scale(1.12) translateX(-1%)',o:'70% 50%'},'60% 50%','#contact']
   ];
   var stage=document.getElementById('hxStage');if(!stage)return;
   var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,DUR=7000,cur=-1,t,paused=false;
