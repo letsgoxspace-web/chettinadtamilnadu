@@ -69,13 +69,11 @@ window.SITE_CONFIG = {
   gallery: [
     {name:{en:'Chettinad Biryani',ar:'برياني شيتيناد',ta:'செட்டிநாடு பிரியாணி'},category:'Grill & Biryani',image:'assets/menu-mutton-biryani.jpg?v=3',alt:'Chettinad biryani on a steel plate with gravy'},
     {name:{en:'Grilled Chicken',ar:'دجاج مشوي',ta:'கிரில் சிக்கன்'},category:'Grill & Biryani',image:'assets/menu-grilled-chicken.jpg?v=3',alt:'Chettinad grilled chicken with dips'},
-    {name:{en:'Chettinad Chicken',ar:'دجاج شيتيناد',ta:'செட்டிநாடு சிக்கன்'},category:'Curries & Seafood',image:'assets/menu-chettinad-chicken.jpg?v=3',alt:'Spicy Chettinad fried chicken on a brass plate'},
     {name:{en:'Pepper Roast',ar:'روست الفلفل',ta:'மிளகு வறுவல்'},category:'Curries & Seafood',image:'assets/hero-alt-07.jpg?v=3',alt:'Chicken pepper roast in a stone bowl'},
     {name:{en:'Prawn Masala Fry',ar:'روبيان ماسالا',ta:'இறால் மசாலா'},category:'Curries & Seafood',image:'assets/hero-alt-08.jpg?v=3',alt:'Prawn masala fry in a white bowl'},
     {name:{en:'Pongal & Vada',ar:'بونجال وفادا',ta:'பொங்கல் வடை'},category:'Tiffin',image:'assets/hero-alt-04.jpg?v=3',alt:'Ven pongal with vada and chutneys on banana leaf'},
     {name:{en:'Onion Uthappam',ar:'أوتابام بالبصل',ta:'வெங்காய ஊத்தப்பம்'},category:'Tiffin',image:'assets/hero-alt-05.jpg?v=3',alt:'Onion uthappam with chutneys and sambar'},
     {name:{en:'Poori Set',ar:'بوري',ta:'பூரி செட்'},category:'Tiffin',image:'assets/hero-alt-06.jpg?v=3',alt:'Puffed pooris with potato masala'},
-    {name:{en:'Samosa',ar:'سمبوسة',ta:'சமோசா'},category:'Starters & Chinese',image:'assets/menu-samosa.jpg?v=3',alt:'Golden samosas with chutneys'},
     {name:{en:'Prawn 65',ar:'روبيان 65',ta:'இறால் 65'},category:'Starters & Chinese',image:'assets/hero-alt-09.jpg?v=3',alt:'Crispy prawn 65 with onion and lemon'},
     {name:{en:'Gobi 65',ar:'جوبي 65',ta:'கோபி 65'},category:'Starters & Chinese',image:'assets/hero-alt-12.jpg?v=3',alt:'Crispy cauliflower gobi 65'},
     {name:{en:'Fresh Juice',ar:'عصير طازج',ta:'புதிய பழச்சாறு'},category:'Drinks',image:'assets/menu-fresh-juice.jpg?v=3',alt:'Colourful fresh fruit juices'}
