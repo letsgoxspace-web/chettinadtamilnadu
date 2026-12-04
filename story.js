@@ -92,4 +92,17 @@
   // ---- No-crop gallery: blurred fill behind each photo ----
   function galFill(){[].forEach.call(document.querySelectorAll('.gallery-photo'),function(ph){var im=ph.querySelector('img');if(im&&!ph.dataset.bg){ph.dataset.bg=1;ph.style.setProperty('--bgimg','url("'+im.getAttribute('src')+'")');}});}
   galFill();var gg=document.getElementById('gallery')||document.body;new MutationObserver(galFill).observe(gg,{childList:true,subtree:true});
+
+  // ---- Scrolling bar: all food names, brand + phone after every 5 dishes ----
+  function buildTicker(){var mq=document.querySelector('.marquee>div'),cfg=window.SITE_CONFIG;if(!mq||!cfg||!cfg.menu)return;
+    var L=(document.documentElement.lang||'en').slice(0,2);if(!/^(en|ar|ta)$/.test(L))L='en';
+    var esc=function(t){return String(t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+    var tel=(cfg.phone||'+974 4472 8993'),telHref='tel:'+tel.replace(/[^+\d]/g,'');
+    var brand='<span class="mq-brand">'+esc(cfg.name||'Chettinad Tamilnadu Restaurant')+' / <a href="'+telHref+'">'+esc(tel)+'</a></span><i>✳</i>';
+    var h='';cfg.menu.forEach(function(d,i){h+='<span class="mq-food">'+esc((d.name[L]||d.name.en)).toUpperCase()+'</span><i>✳</i>';if((i+1)%5===0)h+=brand;});
+    if(cfg.menu.length%5)h+=brand;
+    mq.innerHTML=h+h; // doubled for a seamless loop
+    requestAnimationFrame(function(){var w=mq.scrollWidth/2;mq.style.animationDuration=Math.max(40,w/70)+'s';});}
+  buildTicker();
+  new MutationObserver(buildTicker).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 })();

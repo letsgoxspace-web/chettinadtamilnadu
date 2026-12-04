@@ -90,3 +90,13 @@ body{overflow-x:hidden}
 .map-card iframe{height:70vh!important;min-height:420px;width:100%;filter:none}
 .map-caption{display:none!important}
 @media(max-width:680px){.map-card iframe{height:60vh!important;min-height:360px}}
+/* v10: scrolling food-name ticker */
+.marquee{height:54px!important}
+.marquee>div{display:flex;align-items:center;gap:0}
+.marquee:hover>div{animation-play-state:paused}
+.marquee .mq-food{color:#f6d68f;font-weight:700;letter-spacing:.14em;text-shadow:0 0 12px rgba(246,214,143,.35)}
+.marquee .mq-brand{display:inline-flex;align-items:center;gap:10px;margin:0 6px;padding:7px 14px;border:1px solid #d6b972;border-radius:30px;background:rgba(0,0,0,.18);color:#fff;letter-spacing:.12em}
+.marquee .mq-brand a{color:#f6d68f;font-weight:700;letter-spacing:.08em}
+.marquee .mq-brand a:hover{text-decoration:underline}
+.marquee i{font-style:normal;color:#e1bd7a;margin:0 18px}
+html[dir=rtl] .marquee>div{animation-direction:reverse}
